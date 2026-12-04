@@ -1,0 +1,21 @@
+{
+ "device": "mps",
+ "stock": {
+  "median_ms": 143.6,
+  "p90_ms": 157.1,
+  "rtf": 0.023,
+  "clips": 60
+ },
+ "tuned_merged": {
+  "median_ms": 144.0,
+  "p90_ms": 154.4,
+  "rtf": 0.022,
+  "clips": 60
+ },
+ "tuned_unmerged": {
+  "median_ms": 173.9,
+  "p90_ms": 187.8,
+  "rtf": 0.027,
+  "clips": 60
+ }
+}
