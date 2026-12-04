@@ -1,0 +1,2811 @@
+{
+ "model": "stock",
+ "adapter": null,
+ "split": "test",
+ "cond": "phone",
+ "clips": 400,
+ "wer": 0.152,
+ "seconds": 43.9,
+ "rows": [
+  {
+   "file": "00000.npy",
+   "speaker": "a1b5a6658e92",
+   "ref": "Drug trafficking makes up for an increasingly large portion of crime in Brazil.",
+   "hyp": "Drug trafficking makes up for an increasingly large portion of crime in Brazil.",
+   "wer": 0.0
+  },
+  {
+   "file": "00001.npy",
+   "speaker": "7ee4652a364c",
+   "ref": "The town was destroyed.",
+   "hyp": "The town was destroyed.",
+   "wer": 0.0
+  },
+  {
+   "file": "00002.npy",
+   "speaker": "7ee4652a364c",
+   "ref": "This is the essential bargain that we are proposing.",
+   "hyp": "This is the essential bargain that we are proposing.",
+   "wer": 0.0
+  },
+  {
+   "file": "00003.npy",
+   "speaker": "7ee4652a364c",
+   "ref": "The mountains of southwest China are also designated as a biodiversity hotspot.",
+   "hyp": "The mountains of South-West China are also designated as a biodiversity hotspot.",
+   "wer": 0.167
+  },
+  {
+   "file": "00004.npy",
+   "speaker": "7ee4652a364c",
+   "ref": "He recruited followers by promising of land to any man that supported his cause.",
+   "hyp": "He recruited followers by promising of land to animals that supported his cause.",
+   "wer": 0.143
+  },
+  {
+   "file": "00005.npy",
+   "speaker": "7ee4652a364c",
+   "ref": "He was survived by his wife and children.",
+   "hyp": "He was served wiped by his wife and children.",
+   "wer": 0.25
+  },
+  {
+   "file": "00006.npy",
+   "speaker": "7ee4652a364c",
+   "ref": "People pay user fees for the use of many public services and facilities.",
+   "hyp": "People pay user fees for the use of many public services and facilities.",
+   "wer": 0.0
+  },
+  {
+   "file": "00007.npy",
+   "speaker": "7ee4652a364c",
+   "ref": "He wrote several books about his war experiences including an account of the Trials.",
+   "hyp": "He wrote several books about his war experiences including an account of the trials.",
+   "wer": 0.0
+  },
+  {
+   "file": "00008.npy",
+   "speaker": "7ee4652a364c",
+   "ref": "He also controlled the throttle settings and was the pilot's \"assistant\".",
+   "hyp": "He also controlled the total settings and was the pilot's assistant.",
+   "wer": 0.083
+  },
+  {
+   "file": "00009.npy",
+   "speaker": "7ee4652a364c",
+   "ref": "This wheel arrangement was rare.",
+   "hyp": "This will arrangement was rare.",
+   "wer": 0.2
+  },
+  {
+   "file": "00010.npy",
+   "speaker": "7ee4652a364c",
+   "ref": "Originally the core was a seed.",
+   "hyp": "Originally the core was a seed.",
+   "wer": 0.0
+  },
+  {
+   "file": "00011.npy",
+   "speaker": "7ee4652a364c",
+   "ref": "The book came under official Church scrutiny.",
+   "hyp": "The book came under official church grouping.",
+   "wer": 0.143
+  },
+  {
+   "file": "00012.npy",
+   "speaker": "7ee4652a364c",
+   "ref": "This maybe performed as a cultural performances or during competitions.",
+   "hyp": "This may be performed as a cultural performance or during competitions.",
+   "wer": 0.3
+  },
+  {
+   "file": "00013.npy",
+   "speaker": "7ee4652a364c",
+   "ref": "Their guards will not allow him.",
+   "hyp": "Their guards will not allow him.",
+   "wer": 0.0
+  },
+  {
+   "file": "00014.npy",
+   "speaker": "7ee4652a364c",
+   "ref": "In the meantime, the popularity of the musical style does not break off.",
+   "hyp": "In the meantime, the popularity of the musical style does not break off.",
+   "wer": 0.0
+  },
+  {
+   "file": "00015.npy",
+   "speaker": "7ee4652a364c",
+   "ref": "During the Hundred Years' War, the British took back Argentan.",
+   "hyp": "During the 100 years war, the British took back Argentine.",
+   "wer": 0.1
+  },
+  {
+   "file": "00016.npy",
+   "speaker": "7ee4652a364c",
+   "ref": "Using cage nuts provides several benefits over threaded holes.",
+   "hyp": "Using case nuts provides several benefits over threaded holes.",
+   "wer": 0.111
+  },
+  {
+   "file": "00017.npy",
+   "speaker": "7ee4652a364c",
+   "ref": "You won't do that.",
+   "hyp": "you won't do that",
+   "wer": 0.0
+  },
+  {
+   "file": "00018.npy",
+   "speaker": "7ee4652a364c",
+   "ref": "His wife, Muriel, had died earlier in the year.",
+   "hyp": "His wife, Moruel, had died earlier in the year.",
+   "wer": 0.111
+  },
+  {
+   "file": "00019.npy",
+   "speaker": "7ee4652a364c",
+   "ref": "The name Shim Sham is derived from the club in which they played.",
+   "hyp": "The name Shimsham is derived from the club in which they played.",
+   "wer": 0.154
+  },
+  {
+   "file": "00020.npy",
+   "speaker": "7ee4652a364c",
+   "ref": "However, Army engineers were still interested in the southern causeways to the city.",
+   "hyp": "However, Army engineers were still interested in the southern causeways to the city.",
+   "wer": 0.0
+  },
+  {
+   "file": "00021.npy",
+   "speaker": "43b6f7c6a08a",
+   "ref": "His later choreography \"Second Hand\" was also based on Satie's \"Socrate\".",
+   "hyp": "Is later choreography second hand bolt also based on Sati's so great",
+   "wer": 0.417
+  },
+  {
+   "file": "00022.npy",
+   "speaker": "43b6f7c6a08a",
+   "ref": "Among them most notably were Robert Barclay and William Penn.",
+   "hyp": "Among them, most notable were Robert Barclay and William Penn.",
+   "wer": 0.1
+  },
+  {
+   "file": "00023.npy",
+   "speaker": "43b6f7c6a08a",
+   "ref": "A hypothetical example is provided in \"The Millionaire Next Door\" to explain this concept.",
+   "hyp": "A hypothetical example is provided in the millionaires next door to explain this concept.",
+   "wer": 0.071
+  },
+  {
+   "file": "00024.npy",
+   "speaker": "43b6f7c6a08a",
+   "ref": "Her first husband was Lev, with whom Triana had a daughter.",
+   "hyp": "Her first husband was left, with whom Kriyayana had a daughter.",
+   "wer": 0.182
+  },
+  {
+   "file": "00025.npy",
+   "speaker": "43b6f7c6a08a",
+   "ref": "A detailed survey of the various nonmotile appendages found in eukaryotes is also necessary.",
+   "hyp": "A detailed survey of the various non-motile appendages found in Yukai Otos is also necessary.",
+   "wer": 0.286
+  },
+  {
+   "file": "00026.npy",
+   "speaker": "43b6f7c6a08a",
+   "ref": "Converse with townspeople.",
+   "hyp": "Converse with townspeople.",
+   "wer": 0.0
+  },
+  {
+   "file": "00027.npy",
+   "speaker": "43b6f7c6a08a",
+   "ref": "Trundle left Marine and retired from competitive football at the end of the season.",
+   "hyp": "Krandall left Marin and retired from competitive football at the end of the season.",
+   "wer": 0.143
+  },
+  {
+   "file": "00028.npy",
+   "speaker": "43b6f7c6a08a",
+   "ref": "His later choreography \"Second Hand\" was also based on Satie's \"Socrate\".",
+   "hyp": "Is later choreography second hand bolt also based on Sati's so great",
+   "wer": 0.417
+  },
+  {
+   "file": "00029.npy",
+   "speaker": "43b6f7c6a08a",
+   "ref": "Among them most notably were Robert Barclay and William Penn.",
+   "hyp": "Among them, most notable were Robert Barclay and William Penn.",
+   "wer": 0.1
+  },
+  {
+   "file": "00030.npy",
+   "speaker": "43b6f7c6a08a",
+   "ref": "In Mexico, there are not many tapas bars.",
+   "hyp": "In Mexico, there are not many tapas bars.",
+   "wer": 0.0
+  },
+  {
+   "file": "00031.npy",
+   "speaker": "43b6f7c6a08a",
+   "ref": "A hypothetical example is provided in \"The Millionaire Next Door\" to explain this concept.",
+   "hyp": "A hypothetical example is provided in the millionaires next door to explain this concept.",
+   "wer": 0.071
+  },
+  {
+   "file": "00032.npy",
+   "speaker": "43b6f7c6a08a",
+   "ref": "Afterwards, Harvey is probably reunited with his parents, although the story ends before then.",
+   "hyp": "Afterwards, Hover is probably reunited with his parents although the story ends before then.",
+   "wer": 0.071
+  },
+  {
+   "file": "00033.npy",
+   "speaker": "43b6f7c6a08a",
+   "ref": "Online affairs combine features of close and remote relationships.",
+   "hyp": "Online affairs combine features of close and remote relationships.",
+   "wer": 0.0
+  },
+  {
+   "file": "00034.npy",
+   "speaker": "43b6f7c6a08a",
+   "ref": "The cover and interior illustrations are digitally garbled versions of the cover of \"Amber\".",
+   "hyp": "The cover and interior illustrations are digitally garbled versions of the cover of amber.",
+   "wer": 0.0
+  },
+  {
+   "file": "00035.npy",
+   "speaker": "43b6f7c6a08a",
+   "ref": "Unfortunately for Gove Saulsbury, the third brother, Eli M. Saulsbury also wanted the seat.",
+   "hyp": "Unfortunately for Gaum Sorsper, the third brother, Ellie M. Sorsper, who also wanted the stage.",
+   "wer": 0.429
+  },
+  {
+   "file": "00036.npy",
+   "speaker": "43b6f7c6a08a",
+   "ref": "He was a right-hand batsman from Barbados, where he ran a taxi business.",
+   "hyp": "He was the right-hand batsman from Barbados, where he ran a taxi business.",
+   "wer": 0.071
+  },
+  {
+   "file": "00037.npy",
+   "speaker": "43b6f7c6a08a",
+   "ref": "Woodworth was born at Big Flats, Chemung County, New York.",
+   "hyp": "Woodworth was born at Big Flat, Chamon County, New York.",
+   "wer": 0.2
+  },
+  {
+   "file": "00038.npy",
+   "speaker": "43b6f7c6a08a",
+   "ref": "Main disciples are arts, business, engineering and science.",
+   "hyp": "Main disciplines are Arts, Business, Engineering and Science.",
+   "wer": 0.125
+  },
+  {
+   "file": "00039.npy",
+   "speaker": "43b6f7c6a08a",
+   "ref": "It endeavours to increase economic growth through the development of industry and mining.",
+   "hyp": "It endeavours to increase economic drought through the development of industry and mining.",
+   "wer": 0.077
+  },
+  {
+   "file": "00040.npy",
+   "speaker": "43b6f7c6a08a",
+   "ref": "The regional center is Iloilo City.",
+   "hyp": "The regional centre is Iloilo City.",
+   "wer": 0.0
+  },
+  {
+   "file": "00041.npy",
+   "speaker": "1da450b6301a",
+   "ref": "The team is managed by Graham Lawlor for the current season.",
+   "hyp": "The team is managed by Graham Lawlor for the current season.",
+   "wer": 0.0
+  },
+  {
+   "file": "00042.npy",
+   "speaker": "1da450b6301a",
+   "ref": "Too much heat results in a product with reduced adhesive qualities.",
+   "hyp": "Too much heat results in a product with reduced adhesive qualities.",
+   "wer": 0.0
+  },
+  {
+   "file": "00043.npy",
+   "speaker": "1da450b6301a",
+   "ref": "He is usually considered to be one of the greatest Latin American keepers.",
+   "hyp": "is usually considered to be one of the greatest Latin American keepers.",
+   "wer": 0.077
+  },
+  {
+   "file": "00044.npy",
+   "speaker": "1da450b6301a",
+   "ref": "Said head coach Billy Cunningham, The difference from last year was Moses.",
+   "hyp": "Sadhead coach Billy Cunningham. The difference from last year was Moses.",
+   "wer": 0.167
+  },
+  {
+   "file": "00045.npy",
+   "speaker": "1da450b6301a",
+   "ref": "There are a few other upcoming privately owned clinics.",
+   "hyp": "There are a few other upcoming privately owned clinics.",
+   "wer": 0.0
+  },
+  {
+   "file": "00046.npy",
+   "speaker": "78014d1d0043",
+   "ref": "Byrd was passed over several times for the role of superintendent.",
+   "hyp": "Bird was passed over several times for the role of superintendent.",
+   "wer": 0.091
+  },
+  {
+   "file": "00047.npy",
+   "speaker": "98ccb9e152ff",
+   "ref": "A compact storm, it continued westward while steadily intensifying.",
+   "hyp": "A compact storm is continued westward while steadily intensifying.",
+   "wer": 0.111
+  },
+  {
+   "file": "00048.npy",
+   "speaker": "98ccb9e152ff",
+   "ref": "He supports Manchester United.",
+   "hyp": "He supports Manchester United.",
+   "wer": 0.0
+  },
+  {
+   "file": "00049.npy",
+   "speaker": "98ccb9e152ff",
+   "ref": "A volunteer coordinator is also appointed to manage all volunteer resources and scheduling.",
+   "hyp": "A volunteer coordinator is also appointed to manage all volunteer resources and scheduling.",
+   "wer": 0.0
+  },
+  {
+   "file": "00050.npy",
+   "speaker": "98ccb9e152ff",
+   "ref": "Just perfecting my craft each and every day.",
+   "hyp": "Just perfecting my craft each and every day.",
+   "wer": 0.0
+  },
+  {
+   "file": "00051.npy",
+   "speaker": "98ccb9e152ff",
+   "ref": "It consists of two floors.",
+   "hyp": "It consists of two floors.",
+   "wer": 0.0
+  },
+  {
+   "file": "00052.npy",
+   "speaker": "98ccb9e152ff",
+   "ref": "Go ahead, I've got time.",
+   "hyp": "Go ahead, I've got time.",
+   "wer": 0.0
+  },
+  {
+   "file": "00053.npy",
+   "speaker": "98ccb9e152ff",
+   "ref": "The fire started as three separate fires.",
+   "hyp": "The fire started at three separate fires.",
+   "wer": 0.143
+  },
+  {
+   "file": "00054.npy",
+   "speaker": "98ccb9e152ff",
+   "ref": "They ended up getting split into four groups.",
+   "hyp": "They ended up getting split into four groups.",
+   "wer": 0.0
+  },
+  {
+   "file": "00055.npy",
+   "speaker": "98ccb9e152ff",
+   "ref": "Nick Harris was elected.",
+   "hyp": "Nick Harris was elected.",
+   "wer": 0.0
+  },
+  {
+   "file": "00056.npy",
+   "speaker": "98ccb9e152ff",
+   "ref": "Agriculture in the area is done with terraces to help retain water.",
+   "hyp": "Agriculture in the area is done with Genesis to help retain water.",
+   "wer": 0.083
+  },
+  {
+   "file": "00057.npy",
+   "speaker": "98ccb9e152ff",
+   "ref": "The life history and the larval host species are unknown.",
+   "hyp": "The life history and the larval of species are unknown.",
+   "wer": 0.1
+  },
+  {
+   "file": "00058.npy",
+   "speaker": "98ccb9e152ff",
+   "ref": "The interior features four event spaces.",
+   "hyp": "The entry here features four even spaces.",
+   "wer": 0.5
+  },
+  {
+   "file": "00059.npy",
+   "speaker": "98ccb9e152ff",
+   "ref": "The final was against Maud Stuart.",
+   "hyp": "The final was against Maud Stewart.",
+   "wer": 0.167
+  },
+  {
+   "file": "00060.npy",
+   "speaker": "98ccb9e152ff",
+   "ref": "These adaptation were believed to be caused by environmental isolation and shifting of environment.",
+   "hyp": "These adaptations were believed to be caused by environmental regulation and shifting of environment.",
+   "wer": 0.143
+  },
+  {
+   "file": "00061.npy",
+   "speaker": "98ccb9e152ff",
+   "ref": "The parties involved made it clear that patients could not volunteer for this investigation.",
+   "hyp": "The parties involved made it clear that patients could not volunteer for this investigation.",
+   "wer": 0.0
+  },
+  {
+   "file": "00062.npy",
+   "speaker": "98ccb9e152ff",
+   "ref": "Price.",
+   "hyp": "Price.",
+   "wer": 0.0
+  },
+  {
+   "file": "00063.npy",
+   "speaker": "98ccb9e152ff",
+   "ref": "He had an opportunity to become an assembly election candidate for Ahmedabad East constituency.",
+   "hyp": "He had an opportunity to become an assembly election candidate for Ayurveda Bhaat's constituency.",
+   "wer": 0.214
+  },
+  {
+   "file": "00064.npy",
+   "speaker": "98ccb9e152ff",
+   "ref": "Fossils are relatively common across Algeria and Morocco.",
+   "hyp": "Shosses are relatively common across Nigeria and Moro Co.",
+   "wer": 0.5
+  },
+  {
+   "file": "00065.npy",
+   "speaker": "98ccb9e152ff",
+   "ref": "And eventually they fall in love.",
+   "hyp": "And eventually they fall in love.",
+   "wer": 0.0
+  },
+  {
+   "file": "00066.npy",
+   "speaker": "98ccb9e152ff",
+   "ref": "The service took place in Cyril and Methodius in Michalovce.",
+   "hyp": "The service took place in Siren and Metodius in Michael Moles.",
+   "wer": 0.4
+  },
+  {
+   "file": "00067.npy",
+   "speaker": "20acb8fe88fc",
+   "ref": "And where are you going?",
+   "hyp": "And where are you going?",
+   "wer": 0.0
+  },
+  {
+   "file": "00068.npy",
+   "speaker": "8144141ad8ad",
+   "ref": "Thus, this leads for a variety across the land.",
+   "hyp": "Thus this leads for a variety across the land.",
+   "wer": 0.0
+  },
+  {
+   "file": "00069.npy",
+   "speaker": "22645b0a0f10",
+   "ref": "So until they really stopped coming, why not continue to make more?",
+   "hyp": "So until the real stop coming why not continue to make more",
+   "wer": 0.25
+  },
+  {
+   "file": "00070.npy",
+   "speaker": "22645b0a0f10",
+   "ref": "His album \"Shifting Gears\" marked his major-label debut.",
+   "hyp": "This album Shifting Gear marked his major label debut.",
+   "wer": 0.222
+  },
+  {
+   "file": "00071.npy",
+   "speaker": "22645b0a0f10",
+   "ref": "Here the boat was beached and up-turned to provide a shelter.",
+   "hyp": "Here the boat was beached and upturned to provide shelter.",
+   "wer": 0.25
+  },
+  {
+   "file": "00072.npy",
+   "speaker": "c71d0f75c912",
+   "ref": "All songs were composed by Peter Tosh.",
+   "hyp": "All songs were composed by Peter Tosh.",
+   "wer": 0.0
+  },
+  {
+   "file": "00073.npy",
+   "speaker": "c71d0f75c912",
+   "ref": "The fish farm located in Loch Odhairn is operated by the Scottish Salmon Company.",
+   "hyp": "The fish form located in Locke-Odd-Hard is operated by the Scotsy-Selman Company.",
+   "wer": 0.429
+  },
+  {
+   "file": "00074.npy",
+   "speaker": "4895292db4dc",
+   "ref": "The meetings are usually held annually.",
+   "hyp": "The meetings are usually held annually.",
+   "wer": 0.0
+  },
+  {
+   "file": "00075.npy",
+   "speaker": "4895292db4dc",
+   "ref": "Some pieces of worked wood have been preserved as well.",
+   "hyp": "Some pieces of work would have been preserved as well.",
+   "wer": 0.2
+  },
+  {
+   "file": "00076.npy",
+   "speaker": "4895292db4dc",
+   "ref": "Pictures show that he wore a full beard.",
+   "hyp": "Picture show that he wore a full beard.",
+   "wer": 0.125
+  },
+  {
+   "file": "00077.npy",
+   "speaker": "17e359fce37a",
+   "ref": "He left his fortune, which amounted to twelve talents, to Arcesilaus.",
+   "hyp": "He left his fortune which amounted to 12 talents to Arsicilas.",
+   "wer": 0.091
+  },
+  {
+   "file": "00078.npy",
+   "speaker": "c2a80d527ec8",
+   "ref": "He was buried in the churchyard of historic Zion Episcopal Church.",
+   "hyp": "He was buried in the churchyard of historic Zion Episcopal Church.",
+   "wer": 0.0
+  },
+  {
+   "file": "00079.npy",
+   "speaker": "c2a80d527ec8",
+   "ref": "The conflict subsequently became known as \"War of the Peters\".",
+   "hyp": "The conflict subsequently became known as War of Debuters.",
+   "wer": 0.2
+  },
+  {
+   "file": "00080.npy",
+   "speaker": "c2a80d527ec8",
+   "ref": "Their daughter Maude Florence (Bonnie) Shee Ping was born later the same year.",
+   "hyp": "Their doctor, Maudé Florence Bonny. Sheeping was born later, the same year.",
+   "wer": 0.25
+  },
+  {
+   "file": "00081.npy",
+   "speaker": "45331a99e63b",
+   "ref": "The two preachers became lifelong friends.",
+   "hyp": "The two preachers became lifelong friends.",
+   "wer": 0.0
+  },
+  {
+   "file": "00082.npy",
+   "speaker": "4300342f77a4",
+   "ref": "Interpreting visual images of proverbs is subjective, but familiarity with the depicted proverb helps.",
+   "hyp": "Interpreting visual images of proverbs is subjective, but familiarity with the depicted proverbs helps.",
+   "wer": 0.071
+  },
+  {
+   "file": "00083.npy",
+   "speaker": "8b92f0d0b2e3",
+   "ref": "In a true Kingdom of Ends, acting virtuously will be rewarded with happiness.",
+   "hyp": "In a true kingdom of ends, acting virtuously will be rewarded with happiness.",
+   "wer": 0.0
+  },
+  {
+   "file": "00084.npy",
+   "speaker": "8b92f0d0b2e3",
+   "ref": "Malevich also painted \"White on White\" which was also heralded as a milestone.",
+   "hyp": "Malavik also painted white on white which was also heralded as a milestone.",
+   "wer": 0.077
+  },
+  {
+   "file": "00085.npy",
+   "speaker": "aafda704e527",
+   "ref": "It's better if made ahead of time & heated with turkey drippings.",
+   "hyp": "It's better if made ahead of time and heated with turkey drippings.",
+   "wer": 0.083
+  },
+  {
+   "file": "00086.npy",
+   "speaker": "10760421cfc9",
+   "ref": "The Sri Lanka grey hornbill is a large bird at in length.",
+   "hyp": "The Sri Lanka Grey Horn Bill is a large bird at in length.",
+   "wer": 0.167
+  },
+  {
+   "file": "00087.npy",
+   "speaker": "10760421cfc9",
+   "ref": "Need safety checks on locomotive and a sufficient number of cars.",
+   "hyp": "need safety checks on locomotives and a sufficient number of cars.",
+   "wer": 0.091
+  },
+  {
+   "file": "00088.npy",
+   "speaker": "10760421cfc9",
+   "ref": "They will be changing their name to the West Texas Roughnecks.",
+   "hyp": "They will be changing their name to the West Texas Loughnakes.",
+   "wer": 0.091
+  },
+  {
+   "file": "00089.npy",
+   "speaker": "10760421cfc9",
+   "ref": "Stanisha was an unrelated man who did not know Arnold.",
+   "hyp": "Stanisha was an unrelated man who did not know Arnold.",
+   "wer": 0.0
+  },
+  {
+   "file": "00090.npy",
+   "speaker": "0a83baf2d66b",
+   "ref": "However, they still felt as if the album captured their aggressive sound.",
+   "hyp": "However, they still felt as if the album kept said they are aggressive sound.",
+   "wer": 0.333
+  },
+  {
+   "file": "00091.npy",
+   "speaker": "0a83baf2d66b",
+   "ref": "Her writings strengthen more onto hope and a nice peaceful life.",
+   "hyp": "Her writings strengthen more on to hope and a nice peaceful life.",
+   "wer": 0.182
+  },
+  {
+   "file": "00092.npy",
+   "speaker": "e6dd3d6dbca2",
+   "ref": "Dates in parentheses are not exact and usually vary by a day or two.",
+   "hyp": "Bates and parentheses are not exact and usually vary by day or two.",
+   "wer": 0.214
+  },
+  {
+   "file": "00093.npy",
+   "speaker": "70c96a46f682",
+   "ref": "Since the right wing was extremely fragmented, examination of debris provided no useful information.",
+   "hyp": "Since the right wing was extremely fragmented, examination of debris provided no useful information.",
+   "wer": 0.0
+  },
+  {
+   "file": "00094.npy",
+   "speaker": "70c96a46f682",
+   "ref": "Sizing may be done by hand, or in a sizing machine.",
+   "hyp": "Sizing may be done by hand or in a sizing machine.",
+   "wer": 0.0
+  },
+  {
+   "file": "00095.npy",
+   "speaker": "70c96a46f682",
+   "ref": "Prosser himself said that these reports will be proven to be false.",
+   "hyp": "Roster himself said that these reports will be proven to be false.",
+   "wer": 0.083
+  },
+  {
+   "file": "00096.npy",
+   "speaker": "70c96a46f682",
+   "ref": "The data-flow confluence operator used is set union, and the analysis is forward flow.",
+   "hyp": "The data flow constant operator used a set union and the analysis is forward flow.",
+   "wer": 0.133
+  },
+  {
+   "file": "00097.npy",
+   "speaker": "70c96a46f682",
+   "ref": "This guarantee was done via an amendment to the Federal Constitution of Malaysia.",
+   "hyp": "This guarantee was done by an amendment to the Federal Constitution of Malaysia.",
+   "wer": 0.077
+  },
+  {
+   "file": "00098.npy",
+   "speaker": "70c96a46f682",
+   "ref": "The Serpent Squad later reappeared in Ultimate Comics Spider-Man again hunting for the Crown.",
+   "hyp": "The Serpent Squad later reappeared in Ultimate Comics by Demand again hunting for the ground.",
+   "wer": 0.2
+  },
+  {
+   "file": "00099.npy",
+   "speaker": "70c96a46f682",
+   "ref": "Leinefelde station is located on the Halle-Hann.",
+   "hyp": "Line Self Station, Iwlagirah, Mehal-e-Han",
+   "wer": 1.0
+  },
+  {
+   "file": "00100.npy",
+   "speaker": "70c96a46f682",
+   "ref": "The underlying soil is on Boulder Clay.",
+   "hyp": "The underlang soil is emboldedly",
+   "wer": 0.571
+  },
+  {
+   "file": "00101.npy",
+   "speaker": "70c96a46f682",
+   "ref": "To their surprise, the Bohemians retreated at their advance.",
+   "hyp": "To their surprise, the Bohemians retreated at their advance.",
+   "wer": 0.0
+  },
+  {
+   "file": "00102.npy",
+   "speaker": "70c96a46f682",
+   "ref": "She and her sister Sylvia did not get along.",
+   "hyp": "She and her sister Sylvia did not get along.",
+   "wer": 0.0
+  },
+  {
+   "file": "00103.npy",
+   "speaker": "70c96a46f682",
+   "ref": "His first teacher was Juozas Miltinis.",
+   "hyp": "His first teacher was Joseph Miltonis.",
+   "wer": 0.333
+  },
+  {
+   "file": "00104.npy",
+   "speaker": "70c96a46f682",
+   "ref": "This animal is mainly solitary except during mating in late winter.",
+   "hyp": "This animal is mainly solitary except during mating in late winter.",
+   "wer": 0.0
+  },
+  {
+   "file": "00105.npy",
+   "speaker": "70c96a46f682",
+   "ref": "It's hard to believe it didn't win.",
+   "hyp": "It's hard to believe it didn't ring.",
+   "wer": 0.111
+  },
+  {
+   "file": "00106.npy",
+   "speaker": "70c96a46f682",
+   "ref": "He died at Somerset, Massachusetts.",
+   "hyp": "He directs comments at Massachusetts.",
+   "wer": 0.6
+  },
+  {
+   "file": "00107.npy",
+   "speaker": "70c96a46f682",
+   "ref": "There are small craters across several other parts of the rim.",
+   "hyp": "There are small craters across several parts of the room.",
+   "wer": 0.182
+  },
+  {
+   "file": "00108.npy",
+   "speaker": "70c96a46f682",
+   "ref": "It was one of the fastest sports car concepts in the world.",
+   "hyp": "It was another fastest sports car concept in the world.",
+   "wer": 0.333
+  },
+  {
+   "file": "00109.npy",
+   "speaker": "70c96a46f682",
+   "ref": "Field measurement is accomplished using a pyranometer.",
+   "hyp": "Seam measurement is accomplished using a pyrronometer.",
+   "wer": 0.286
+  },
+  {
+   "file": "00110.npy",
+   "speaker": "70c96a46f682",
+   "ref": "It was named after the North Corona Land Company.",
+   "hyp": "It was named after the North Corona Land Company.",
+   "wer": 0.0
+  },
+  {
+   "file": "00111.npy",
+   "speaker": "70c96a46f682",
+   "ref": "When the Dedman family sold ClubCorp, they retained Pinehurst.",
+   "hyp": "When the Deadman family sold the clubcott, they retained fine hearst.",
+   "wer": 0.556
+  },
+  {
+   "file": "00112.npy",
+   "speaker": "70c96a46f682",
+   "ref": "Bank vaults are built as custom orders.",
+   "hyp": "Bankways are built as custom orders.",
+   "wer": 0.286
+  },
+  {
+   "file": "00113.npy",
+   "speaker": "d7145f3d88fd",
+   "ref": "The Virginia Colony claimed the area as part of its vast Augusta County.",
+   "hyp": "The Virginia colony claimed the area as part of its last Augusta County.",
+   "wer": 0.077
+  },
+  {
+   "file": "00114.npy",
+   "speaker": "10e1d600d07a",
+   "ref": "I fear they're going to split up.",
+   "hyp": "up here they are going to speed up",
+   "wer": 0.375
+  },
+  {
+   "file": "00115.npy",
+   "speaker": "6cf16bc67ac9",
+   "ref": "The inn was owned for a period by the novelist Alistair MacLean.",
+   "hyp": "The inn was owned for a period by the novelist Alistair MacLean.",
+   "wer": 0.0
+  },
+  {
+   "file": "00116.npy",
+   "speaker": "3bf0b9af22e2",
+   "ref": "Farvardin was born in Tehran, Iran.",
+   "hyp": "Firewarding was born in Tehran, Iran.",
+   "wer": 0.167
+  },
+  {
+   "file": "00117.npy",
+   "speaker": "aafcf290f445",
+   "ref": "The players are members of a covert mercenary team known as the \"Wolf Force\".",
+   "hyp": "The players are members of the Covert Martial Arts Team known as the Wolf Force.",
+   "wer": 0.214
+  },
+  {
+   "file": "00118.npy",
+   "speaker": "aafcf290f445",
+   "ref": "Another unusual custom of Brag is that the deck is rarely shuffled.",
+   "hyp": "Another unusual custom of Prague is that the deck is really shuffled.",
+   "wer": 0.167
+  },
+  {
+   "file": "00119.npy",
+   "speaker": "aafcf290f445",
+   "ref": "Ballpoint was his nickname in real life.",
+   "hyp": "Ballpoint Horses, Nick Payment, Kriya Rajesh.",
+   "wer": 0.857
+  },
+  {
+   "file": "00120.npy",
+   "speaker": "aafcf290f445",
+   "ref": "Archbishop Cranmer and Doctor Butts, physician to the king, were his early patrons.",
+   "hyp": "Archbishop Kramer and Dr. Barts, physician to the King, will his early patrons.",
+   "wer": 0.231
+  },
+  {
+   "file": "00121.npy",
+   "speaker": "aafcf290f445",
+   "ref": "He remained there until he died.",
+   "hyp": "He remained there until he died.",
+   "wer": 0.0
+  },
+  {
+   "file": "00122.npy",
+   "speaker": "aafcf290f445",
+   "ref": "He grew up in Hialeah and graduated Hialeah High School.",
+   "hyp": "He grew up in Halaya and graduated Halaya High School.",
+   "wer": 0.2
+  },
+  {
+   "file": "00123.npy",
+   "speaker": "aafcf290f445",
+   "ref": "It is believed the necrosis caused his summer condylar fracture.",
+   "hyp": "It is believed that Necrosis caused his summer continental fracture.",
+   "wer": 0.2
+  },
+  {
+   "file": "00124.npy",
+   "speaker": "aafcf290f445",
+   "ref": "Discussion of other more elaborate systems of number appears below.",
+   "hyp": "Discussion of other more elaborate systems of number appears below.",
+   "wer": 0.0
+  },
+  {
+   "file": "00125.npy",
+   "speaker": "aafcf290f445",
+   "ref": "Where shall I give it to you?",
+   "hyp": "O Eshala give it to you.",
+   "wer": 0.429
+  },
+  {
+   "file": "00126.npy",
+   "speaker": "aafcf290f445",
+   "ref": "Everything comes back to those two.",
+   "hyp": "everything comes back to those two.",
+   "wer": 0.0
+  },
+  {
+   "file": "00127.npy",
+   "speaker": "aafcf290f445",
+   "ref": "John E. Sununu, the Republican nominee, won a narrow victory.",
+   "hyp": "John Isenano, the Republican nominee won an arrow victory.",
+   "wer": 0.4
+  },
+  {
+   "file": "00128.npy",
+   "speaker": "fd52910d2429",
+   "ref": "He showed his support for Lien Chan and James Soong.",
+   "hyp": "He showed his support for Leon Chan and James Bond.",
+   "wer": 0.2
+  },
+  {
+   "file": "00129.npy",
+   "speaker": "fd52910d2429",
+   "ref": "Duncan Roads and his partner Catherine Simons have produced the magazine since then.",
+   "hyp": "John Condraud, Danny Espat, and Catherine Simons help you to use the magazine scene.",
+   "wer": 0.846
+  },
+  {
+   "file": "00130.npy",
+   "speaker": "fd52910d2429",
+   "ref": "Along with hired driver Chuck Daigh, the two were initially successful in racing.",
+   "hyp": "Long with higher drivers have days that are over initially successful investing.",
+   "wer": 0.769
+  },
+  {
+   "file": "00131.npy",
+   "speaker": "fd52910d2429",
+   "ref": "McHugh set up a full-time constituency office in Letterkenny.",
+   "hyp": "Mac Hughes set up a full-time transitancy office in Ledger,",
+   "wer": 0.4
+  },
+  {
+   "file": "00132.npy",
+   "speaker": "fd52910d2429",
+   "ref": "Spennymoor became part of the South West Durham depressed area.",
+   "hyp": "anymore became part of the Southwest Doham Deep Press Area.",
+   "wer": 0.5
+  },
+  {
+   "file": "00133.npy",
+   "speaker": "fd52910d2429",
+   "ref": "The material is often composed of highly stretchy spandex and nylon.",
+   "hyp": "The material is often composed of highly stretchy spandex and nylon.",
+   "wer": 0.0
+  },
+  {
+   "file": "00134.npy",
+   "speaker": "fd52910d2429",
+   "ref": "Serbian humour is centuries old.",
+   "hyp": "Soviet humor is centuries old.",
+   "wer": 0.2
+  },
+  {
+   "file": "00135.npy",
+   "speaker": "fd52910d2429",
+   "ref": "He played in South Africa during that time.",
+   "hyp": "He played in South Africa during that time.",
+   "wer": 0.0
+  },
+  {
+   "file": "00136.npy",
+   "speaker": "fd52910d2429",
+   "ref": "This observation however does not allow definite conclusions to be drawn at this point.",
+   "hyp": "This observation however does not allow definite conclusions to be drawn at this point.",
+   "wer": 0.0
+  },
+  {
+   "file": "00137.npy",
+   "speaker": "fd52910d2429",
+   "ref": "No house or land went with the post and the work was hard.",
+   "hyp": "No household land went with the post and the work was hard.",
+   "wer": 0.154
+  },
+  {
+   "file": "00138.npy",
+   "speaker": "fd52910d2429",
+   "ref": "In response, two major Colorado newspapers defended the Senator.",
+   "hyp": "In response, two major colorado new staples defended the financials.",
+   "wer": 0.333
+  },
+  {
+   "file": "00139.npy",
+   "speaker": "fd52910d2429",
+   "ref": "After an accident, he was back to his old self again.",
+   "hyp": "Off to an accident he puts back to his over the self again.",
+   "wer": 0.455
+  },
+  {
+   "file": "00140.npy",
+   "speaker": "fd52910d2429",
+   "ref": "Cuellar was found dead the following day.",
+   "hyp": "Quelleur was founded the following day.",
+   "wer": 0.429
+  },
+  {
+   "file": "00141.npy",
+   "speaker": "fd52910d2429",
+   "ref": "He has said his greatest career influence is \"Peanuts\"' Charles Schulz.",
+   "hyp": "He has said his greatest career influence is Peanut Charles Sheridan.",
+   "wer": 0.182
+  },
+  {
+   "file": "00142.npy",
+   "speaker": "fd52910d2429",
+   "ref": "He was a left-handed batsman and left-arm fast round-arm bowler.",
+   "hyp": "He was a left-handed batsman and left down fast-round arm bowler.",
+   "wer": 0.077
+  },
+  {
+   "file": "00143.npy",
+   "speaker": "fd52910d2429",
+   "ref": "The facility has a long-running optical laboratory to grind lenses and produce eyeglasses.",
+   "hyp": "The facility has a long running optical laboratory with a grind line set and studio side glasses.",
+   "wer": 0.5
+  },
+  {
+   "file": "00144.npy",
+   "speaker": "fd52910d2429",
+   "ref": "Much of the legislative style was adapted from the Roman Law Code of Justinian.",
+   "hyp": "Match of the legislative style was adopted from the Roman law code of Justinian.",
+   "wer": 0.143
+  },
+  {
+   "file": "00145.npy",
+   "speaker": "fd52910d2429",
+   "ref": "Various exterior locations can be seen in many episodes.",
+   "hyp": "Various exterior locations can be seen in many episodes.",
+   "wer": 0.0
+  },
+  {
+   "file": "00146.npy",
+   "speaker": "fd52910d2429",
+   "ref": "In this he seems in a great measure to have succeeded.",
+   "hyp": "And this here seems in a great measure to have succeeded.",
+   "wer": 0.182
+  },
+  {
+   "file": "00147.npy",
+   "speaker": "fd52910d2429",
+   "ref": "It was devised by Reg Watson who also created \"Neighbours\".",
+   "hyp": "First, there was used to by Rick Watson, who also created Neighbors.",
+   "wer": 0.5
+  },
+  {
+   "file": "00148.npy",
+   "speaker": "da10f782c53d",
+   "ref": "His honorary knighthood became substantive when he became a British citizen.",
+   "hyp": "His honorary knighthood became substantive when he became a British citizen.",
+   "wer": 0.0
+  },
+  {
+   "file": "00149.npy",
+   "speaker": "c36e3f3a1fd4",
+   "ref": "A few months later he settled into the role on a full-time basis.",
+   "hyp": "A few months later he settled into the role on a full-time basis.",
+   "wer": 0.0
+  },
+  {
+   "file": "00150.npy",
+   "speaker": "c36e3f3a1fd4",
+   "ref": "Subsequently, the algorithm was declassified.",
+   "hyp": "Subsequently, the algorithm was declassified.",
+   "wer": 0.0
+  },
+  {
+   "file": "00151.npy",
+   "speaker": "c36e3f3a1fd4",
+   "ref": "He wrote five manuscripts during this period, including \"Where the Red Fern Grows\".",
+   "hyp": "He wrote five manuscripts during the spirit, including where the red phone grows.",
+   "wer": 0.231
+  },
+  {
+   "file": "00152.npy",
+   "speaker": "c36e3f3a1fd4",
+   "ref": "Yong Gong also had a naughty and greedy son, Jae-hong.",
+   "hyp": "Yonggong also had an Audi and 3D son, Jai Hong.",
+   "wer": 0.636
+  },
+  {
+   "file": "00153.npy",
+   "speaker": "9316b46f998f",
+   "ref": "Again, Russell declined to double-team West.",
+   "hyp": "Again, Russell declined to double the inquest.",
+   "wer": 0.286
+  },
+  {
+   "file": "00154.npy",
+   "speaker": "9316b46f998f",
+   "ref": "There have also been no vote campaigns in Canada and Spain.",
+   "hyp": "There have also been no vote campaigns in Canada and Spain.",
+   "wer": 0.0
+  },
+  {
+   "file": "00155.npy",
+   "speaker": "9316b46f998f",
+   "ref": "Van Haltren played baseball as a kid and became a pitcher.",
+   "hyp": "Van Halckrand played baseball as a kid and became a pitcher.",
+   "wer": 0.091
+  },
+  {
+   "file": "00156.npy",
+   "speaker": "9316b46f998f",
+   "ref": "Doctor Blalock is known for having an appreciation of sports and the outdoors.",
+   "hyp": "Dr. Blalock is known for having an appreciation of sports and the oddball.",
+   "wer": 0.077
+  },
+  {
+   "file": "00157.npy",
+   "speaker": "9316b46f998f",
+   "ref": "Albury is a regional electorate in the state's south.",
+   "hyp": "Albury is a regional electorate in the state south.",
+   "wer": 0.1
+  },
+  {
+   "file": "00158.npy",
+   "speaker": "9316b46f998f",
+   "ref": "Two sections were built but the project was cancelled, mainly for environmental reasons.",
+   "hyp": "Two sections were built but the project was cancelled mainly for environment reasons.",
+   "wer": 0.077
+  },
+  {
+   "file": "00159.npy",
+   "speaker": "9316b46f998f",
+   "ref": "As a result of this explosion, technological advancement by handset manufacturers became rapid.",
+   "hyp": "As a result of this explosion, technological advancement by handset manufacturers became rapid.",
+   "wer": 0.0
+  },
+  {
+   "file": "00160.npy",
+   "speaker": "9316b46f998f",
+   "ref": "Arrays of arrays are transparently supported since an array itself is just another object.",
+   "hyp": "Arrays of arrays are transparently supported since an array itself is just another object.",
+   "wer": 0.0
+  },
+  {
+   "file": "00161.npy",
+   "speaker": "9316b46f998f",
+   "ref": "But he is still the best player I've ever seen.",
+   "hyp": "But he is still the best player I've ever seen.",
+   "wer": 0.0
+  },
+  {
+   "file": "00162.npy",
+   "speaker": "9316b46f998f",
+   "ref": "The City of Kennard is served by the Kennard Independent School District.",
+   "hyp": "The city of Canard is served by the Canard Independence School District.",
+   "wer": 0.25
+  },
+  {
+   "file": "00163.npy",
+   "speaker": "9316b46f998f",
+   "ref": "Rugarth, totally powerless, and largely mindless, is sent to Medicus One for treatment.",
+   "hyp": "Rukat, totally powerless and largely mindless, is sent to a medical one for treatment.",
+   "wer": 0.231
+  },
+  {
+   "file": "00164.npy",
+   "speaker": "9316b46f998f",
+   "ref": "A master diver is qualified to wear the master diver badge.",
+   "hyp": "A master driver is qualified to wear the master driver badge.",
+   "wer": 0.182
+  },
+  {
+   "file": "00165.npy",
+   "speaker": "9316b46f998f",
+   "ref": "Attendees of these conferences include later Objectivist writers Tara Smith and Lindsay Perigo.",
+   "hyp": "Attentives of these conferences include latest objectivist writers Tara Smith and Linseh Perigo.",
+   "wer": 0.231
+  },
+  {
+   "file": "00166.npy",
+   "speaker": "9316b46f998f",
+   "ref": "Stormare is a Christian and has said that he has had contact with God.",
+   "hyp": "Stowmer is a Christian and has said that he has had come back with God.",
+   "wer": 0.214
+  },
+  {
+   "file": "00167.npy",
+   "speaker": "9316b46f998f",
+   "ref": "Moraes started his career in minor youth motorsports.",
+   "hyp": "Morris started his career in minor youth motorsports.",
+   "wer": 0.125
+  },
+  {
+   "file": "00168.npy",
+   "speaker": "9316b46f998f",
+   "ref": "Panipuri has various names, depending on the region.",
+   "hyp": "Pani Puri has various names depending on the region.",
+   "wer": 0.25
+  },
+  {
+   "file": "00169.npy",
+   "speaker": "9316b46f998f",
+   "ref": "They also tend to spawn in large aggregations, returning annually to the same locations.",
+   "hyp": "They also tend to spawn in large aggregations returning annually the same location.",
+   "wer": 0.143
+  },
+  {
+   "file": "00170.npy",
+   "speaker": "9316b46f998f",
+   "ref": "In the northern center of the floor is a triplet of small craterlets.",
+   "hyp": "In the northern center of the floor is a triplet of small cartilage.",
+   "wer": 0.077
+  },
+  {
+   "file": "00171.npy",
+   "speaker": "1f827bea19ba",
+   "ref": "She attended college to study midwifery and nursing.",
+   "hyp": "She attended college to study midwife-free and nursing.",
+   "wer": 0.25
+  },
+  {
+   "file": "00172.npy",
+   "speaker": "1f827bea19ba",
+   "ref": "What does the preface of the Lord’s Prayer teach us?",
+   "hyp": "What does the fishes of the lords pair teachers?",
+   "wer": 0.545
+  },
+  {
+   "file": "00173.npy",
+   "speaker": "1f827bea19ba",
+   "ref": "There are studies to aid conservation.",
+   "hyp": "There are studies to aid conservation.",
+   "wer": 0.0
+  },
+  {
+   "file": "00174.npy",
+   "speaker": "1f827bea19ba",
+   "ref": "He also proposed not allowing abortions after the seventh month of pregnancy.",
+   "hyp": "He also proposed not allowing abortions after the seventh month of pregnancy.",
+   "wer": 0.0
+  },
+  {
+   "file": "00175.npy",
+   "speaker": "1f827bea19ba",
+   "ref": "Waffles and hot coffee were the house specialty.",
+   "hyp": "Waffles and hot coffee were the house speciality.",
+   "wer": 0.125
+  },
+  {
+   "file": "00176.npy",
+   "speaker": "1f827bea19ba",
+   "ref": "There are three male musicians playing outside the shrine.",
+   "hyp": "There are three male musicians playing outside the shrine.",
+   "wer": 0.0
+  },
+  {
+   "file": "00177.npy",
+   "speaker": "1f827bea19ba",
+   "ref": "He grew up in Edmonton and Abbotsford.",
+   "hyp": "He grew up in Edmonton and above Spode.",
+   "wer": 0.286
+  },
+  {
+   "file": "00178.npy",
+   "speaker": "1f827bea19ba",
+   "ref": "The bean stripes are made of ground beans.",
+   "hyp": "The bean stripes are made of ground beans.",
+   "wer": 0.0
+  },
+  {
+   "file": "00179.npy",
+   "speaker": "36f5af261041",
+   "ref": "The entire area is reclaimed from the sea.",
+   "hyp": "The entire area is reclaimed from the sea.",
+   "wer": 0.0
+  },
+  {
+   "file": "00180.npy",
+   "speaker": "36f5af261041",
+   "ref": "The camera has many setting options, but, unfortunately, saturation is not one of them.",
+   "hyp": "The camera has many setting options but unfortunately, saturation is not one of them.",
+   "wer": 0.0
+  },
+  {
+   "file": "00181.npy",
+   "speaker": "36f5af261041",
+   "ref": "The Process of Meetings of Southeast Europe Defence Ministers has a rotating two-year presidency.",
+   "hyp": "The process of meeting of out east Europe citizens ministers has been rotating to a year's residency.",
+   "wer": 0.6
+  },
+  {
+   "file": "00182.npy",
+   "speaker": "36f5af261041",
+   "ref": "Repair of \"Richelieu\" began during July and August.",
+   "hyp": "Repair of the Shillio began during July in August.",
+   "wer": 0.375
+  },
+  {
+   "file": "00183.npy",
+   "speaker": "36f5af261041",
+   "ref": "He was also a Moroccan international.",
+   "hyp": "This was also Murafkan, Indonesia.",
+   "wer": 0.667
+  },
+  {
+   "file": "00184.npy",
+   "speaker": "36f5af261041",
+   "ref": "It is also the only one without a main town.",
+   "hyp": "It is also the only one without a main tower.",
+   "wer": 0.1
+  },
+  {
+   "file": "00185.npy",
+   "speaker": "36f5af261041",
+   "ref": "It has a small playground, with an open space of grass.",
+   "hyp": "It has a small background with an open space of glass.",
+   "wer": 0.182
+  },
+  {
+   "file": "00186.npy",
+   "speaker": "36f5af261041",
+   "ref": "Mancebo is a stage race specialist, with good climbing and individual time trial performances.",
+   "hyp": "Manseepur is a space with specialist with good timing and individual time trial performance.",
+   "wer": 0.357
+  },
+  {
+   "file": "00187.npy",
+   "speaker": "36f5af261041",
+   "ref": "The wood, commonly known as serpentwood, is mildly popular amongst woodcarving and woodturning hobbyists.",
+   "hyp": "It would commonly known as the question for the finely popular amongst food carving and food turning hobbits.",
+   "wer": 0.857
+  },
+  {
+   "file": "00188.npy",
+   "speaker": "36f5af261041",
+   "ref": "Both series were eventually cancelled.",
+   "hyp": "Both series were eventually cancelled.",
+   "wer": 0.0
+  },
+  {
+   "file": "00189.npy",
+   "speaker": "36f5af261041",
+   "ref": "They had one son, Geoffrey, and one daughter, Patricia.",
+   "hyp": "They had one son Jeffrey and one daughter Patricia.",
+   "wer": 0.111
+  },
+  {
+   "file": "00190.npy",
+   "speaker": "36f5af261041",
+   "ref": "They can be distinguished from other agoutis by their distinct coloring.",
+   "hyp": "They can be distinguished from other agostas by their distinct colouring.",
+   "wer": 0.091
+  },
+  {
+   "file": "00191.npy",
+   "speaker": "36f5af261041",
+   "ref": "They have two children, Jennie and Ethan.",
+   "hyp": "They have two children, many and eight.",
+   "wer": 0.286
+  },
+  {
+   "file": "00192.npy",
+   "speaker": "36f5af261041",
+   "ref": "They then took their efforts nationally.",
+   "hyp": "They then took their first nationality.",
+   "wer": 0.333
+  },
+  {
+   "file": "00193.npy",
+   "speaker": "36f5af261041",
+   "ref": "Some of Barreiros's work has been translated into English, Spanish, French, Italian and Serbian.",
+   "hyp": "Some of the very old work has been transferred into English, Spanish, French, Italian and Soviet.",
+   "wer": 0.333
+  },
+  {
+   "file": "00194.npy",
+   "speaker": "36f5af261041",
+   "ref": "The fire started in the boiler room, just before half-time.",
+   "hyp": "The fire started in the boiler zone just before half time.",
+   "wer": 0.091
+  },
+  {
+   "file": "00195.npy",
+   "speaker": "36f5af261041",
+   "ref": "The last two decades of the Civil List were marked by surpluses and deficits.",
+   "hyp": "The last two decades of the civil civil rights were marked by a surplus of benefits.",
+   "wer": 0.429
+  },
+  {
+   "file": "00196.npy",
+   "speaker": "36f5af261041",
+   "ref": "All four members are related to each other.",
+   "hyp": "All four members are related to each other.",
+   "wer": 0.0
+  },
+  {
+   "file": "00197.npy",
+   "speaker": "36f5af261041",
+   "ref": "He was the older brother of minister Adolphe Monod.",
+   "hyp": "He was the oldest brother of the Minister at House Manor.",
+   "wer": 0.556
+  },
+  {
+   "file": "00198.npy",
+   "speaker": "36f5af261041",
+   "ref": "The first single from the album was \"Last Time\".",
+   "hyp": "The first single from the album was last 10th.",
+   "wer": 0.111
+  },
+  {
+   "file": "00199.npy",
+   "speaker": "c22d30fbc0f1",
+   "ref": "To save fuel, the Ariane rocket has been launched not far from the equator.",
+   "hyp": "To save you, the Ariane rocket has been launched not far from the equator.",
+   "wer": 0.071
+  },
+  {
+   "file": "00200.npy",
+   "speaker": "1d4112a78a34",
+   "ref": "One group was led by Amal Sen and Nazrul Islam.",
+   "hyp": "One group was led by Amal Sen and Nazrul Islam.",
+   "wer": 0.0
+  },
+  {
+   "file": "00201.npy",
+   "speaker": "1d4112a78a34",
+   "ref": "The village is often misspelled as Diamondale.",
+   "hyp": "The village is often misspelled as Diamond Dale.",
+   "wer": 0.286
+  },
+  {
+   "file": "00202.npy",
+   "speaker": "1d4112a78a34",
+   "ref": "The last three are also Blytt-Sernander periods.",
+   "hyp": "The last three are also blight serrador periods.",
+   "wer": 0.25
+  },
+  {
+   "file": "00203.npy",
+   "speaker": "1d4112a78a34",
+   "ref": "After the war he served as a lawyer in military tribunals.",
+   "hyp": "After the war, he served as a lawyer in military tribunals.",
+   "wer": 0.0
+  },
+  {
+   "file": "00204.npy",
+   "speaker": "1d4112a78a34",
+   "ref": "Soon the Crusaders, led by Croatia's Herzog Coloman, stormed Bosnia.",
+   "hyp": "Soon the crusaders led by Croatia's Herzog Coleman stormed Bosnia.",
+   "wer": 0.091
+  },
+  {
+   "file": "00205.npy",
+   "speaker": "1d4112a78a34",
+   "ref": "The event originally took place on what is now the \"Old Course\" at Cheltenham.",
+   "hyp": "The event originally took place on what is now the old course at Cheltenham.",
+   "wer": 0.0
+  },
+  {
+   "file": "00206.npy",
+   "speaker": "1d4112a78a34",
+   "ref": "They responded with outrage to the series' charges.",
+   "hyp": "They responded with outrage to the series charges.",
+   "wer": 0.0
+  },
+  {
+   "file": "00207.npy",
+   "speaker": "1d4112a78a34",
+   "ref": "She is also a specialist on Coptic language and literature.",
+   "hyp": "She is also a specialist on Coptic language and literature.",
+   "wer": 0.0
+  },
+  {
+   "file": "00208.npy",
+   "speaker": "1d4112a78a34",
+   "ref": "Pei was fond of Esperanto, an international auxiliary language.",
+   "hyp": "He was found of Esperanto, an international auxiliary language.",
+   "wer": 0.222
+  },
+  {
+   "file": "00209.npy",
+   "speaker": "1d4112a78a34",
+   "ref": "Born in Barcelona, Catalonia, Ferrer was a pacy and tough-tackling defender.",
+   "hyp": "Born in Barcelona, Catalonia, Ferrer was a pacy and tough tackling defender.",
+   "wer": 0.0
+  },
+  {
+   "file": "00210.npy",
+   "speaker": "1d4112a78a34",
+   "ref": "Snorri Thorfinnsson had two children; a daughter named Hallfrid, and a son named Thorgeir.",
+   "hyp": "Snorri Torfinson had two children, a daughter named Halfred and a son named Thorgeer.",
+   "wer": 0.214
+  },
+  {
+   "file": "00211.npy",
+   "speaker": "1d4112a78a34",
+   "ref": "He spent his last years as a recluse at Cheyne Walk.",
+   "hyp": "He spent his last years as a retoose at Shane Walk.",
+   "wer": 0.182
+  },
+  {
+   "file": "00212.npy",
+   "speaker": "1d4112a78a34",
+   "ref": "His father was born in Barbados and his mother was mixed-raced British and Jamaican.",
+   "hyp": "His father was born in Barbados and his mother was mixed-race British and Jamaican.",
+   "wer": 0.067
+  },
+  {
+   "file": "00213.npy",
+   "speaker": "1d4112a78a34",
+   "ref": "Vanguard released a number of classical recordings, both domestically-produced and imported.",
+   "hyp": "Vanguard released a number of classical recordings, both domestically produced and imported.",
+   "wer": 0.0
+  },
+  {
+   "file": "00214.npy",
+   "speaker": "1d4112a78a34",
+   "ref": "Only the raccoon comes up out of the water.",
+   "hyp": "Only the raccoon comes up out of the water.",
+   "wer": 0.0
+  },
+  {
+   "file": "00215.npy",
+   "speaker": "621e009fa43e",
+   "ref": "The charges were eventually thrown out by the courts.",
+   "hyp": "The charges were eventually thrown out of by the courts.",
+   "wer": 0.111
+  },
+  {
+   "file": "00216.npy",
+   "speaker": "f1364d96e93f",
+   "ref": "Critically he analyzed their function for the construction of reality.",
+   "hyp": "Critically, he analyzed their function for the construction of reality.",
+   "wer": 0.0
+  },
+  {
+   "file": "00217.npy",
+   "speaker": "6f45246868d4",
+   "ref": "There are two contrasting movements of each of these types.",
+   "hyp": "that there are two contrasting moments of each of these types.",
+   "wer": 0.2
+  },
+  {
+   "file": "00218.npy",
+   "speaker": "6f45246868d4",
+   "ref": "After ten weeks one of the three fetuses failed to progress and died.",
+   "hyp": "After 10 weeks, one of the three seduces failed two progress and died.",
+   "wer": 0.154
+  },
+  {
+   "file": "00219.npy",
+   "speaker": "6f45246868d4",
+   "ref": "Sakic's seven points in eight games were a crucial part of the team's success.",
+   "hyp": "Sackix 7.28 games were crucial part of the team's success.",
+   "wer": 0.438
+  },
+  {
+   "file": "00220.npy",
+   "speaker": "6f45246868d4",
+   "ref": "In his memory a function is celebrated every year in February.",
+   "hyp": "In his memory, a function is celebrated every year in February.",
+   "wer": 0.0
+  },
+  {
+   "file": "00221.npy",
+   "speaker": "f4377cf8a443",
+   "ref": "It's good sometimes to let go of your crutches.",
+   "hyp": "It's good sometimes to let go of your crutches.",
+   "wer": 0.0
+  },
+  {
+   "file": "00222.npy",
+   "speaker": "f4377cf8a443",
+   "ref": "Evenings see an hourly service in each direction.",
+   "hyp": "Evening, see an hourly service in each direction.",
+   "wer": 0.125
+  },
+  {
+   "file": "00223.npy",
+   "speaker": "46369e01baf2",
+   "ref": "Japanese beetles, whiteflies and aphids are occasional insect visitors.",
+   "hyp": "Japanese beetles, white flies and aphids are occasional insect visitors.",
+   "wer": 0.222
+  },
+  {
+   "file": "00224.npy",
+   "speaker": "46369e01baf2",
+   "ref": "The album spawned two singles \"Georgia\" and \"Gettin' Some\", the album was certified Gold.",
+   "hyp": "The album spawned two singles, Georgia and Get-N-Tom. The album was certified gold.",
+   "wer": 0.214
+  },
+  {
+   "file": "00225.npy",
+   "speaker": "46369e01baf2",
+   "ref": "The building plans for Government House were drawn up in England.",
+   "hyp": "The building plans for Government House were drawn up in England.",
+   "wer": 0.0
+  },
+  {
+   "file": "00226.npy",
+   "speaker": "46369e01baf2",
+   "ref": "She has two children and self-identifies as bisexual.",
+   "hyp": "She has two children and self-identifies as bisexual.",
+   "wer": 0.0
+  },
+  {
+   "file": "00227.npy",
+   "speaker": "46369e01baf2",
+   "ref": "You can find all the answers to all your questions there.",
+   "hyp": "You can find all the answers to all your questions there.",
+   "wer": 0.0
+  },
+  {
+   "file": "00228.npy",
+   "speaker": "46369e01baf2",
+   "ref": "He was the eldest son of President Theodore Roosevelt and First Lady Edith Roosevelt.",
+   "hyp": "He was the eldest son of President Theodore Roosevelt and First Lady Edith Roosevelt.",
+   "wer": 0.0
+  },
+  {
+   "file": "00229.npy",
+   "speaker": "46369e01baf2",
+   "ref": "The Regent area is acclaimed for its pheasant hunting.",
+   "hyp": "The Regent area is acclaimed for its effecent hunting.",
+   "wer": 0.111
+  },
+  {
+   "file": "00230.npy",
+   "speaker": "46369e01baf2",
+   "ref": "Kitchin was born to a minister in the Rectory at Naughton, Suffolk.",
+   "hyp": "Kitchen was born to a minister in the rectory at Norton Suffolk.",
+   "wer": 0.167
+  },
+  {
+   "file": "00231.npy",
+   "speaker": "46369e01baf2",
+   "ref": "Rice continued to live in the Detroit area.",
+   "hyp": "Rights continue to live in the Detroit area.",
+   "wer": 0.25
+  },
+  {
+   "file": "00232.npy",
+   "speaker": "46369e01baf2",
+   "ref": "Usually, the animal looks like it is about to cry.",
+   "hyp": "Usually the animal looks like it is about to cry.",
+   "wer": 0.0
+  },
+  {
+   "file": "00233.npy",
+   "speaker": "46369e01baf2",
+   "ref": "The investigators found that bribing officials to win contracts was standard operating procedure.",
+   "hyp": "The investigators found that bribing officials to win contracts was standard operating procedure.",
+   "wer": 0.0
+  },
+  {
+   "file": "00234.npy",
+   "speaker": "46369e01baf2",
+   "ref": "There are general hospitals and specialty hospitals.",
+   "hyp": "There are general hospitals and specialty hospitals.",
+   "wer": 0.0
+  },
+  {
+   "file": "00235.npy",
+   "speaker": "46369e01baf2",
+   "ref": "Further research indicated the importance of very careful washing of the acidified cotton.",
+   "hyp": "Further research indicated the importance of very careful washing of the acidified cotton.",
+   "wer": 0.0
+  },
+  {
+   "file": "00236.npy",
+   "speaker": "46369e01baf2",
+   "ref": "Transcona is located in the easternmost tip of the City of Winnipeg.",
+   "hyp": "Transpona is located in the easternmost tip of the city of Vinnipeg.",
+   "wer": 0.167
+  },
+  {
+   "file": "00237.npy",
+   "speaker": "46369e01baf2",
+   "ref": "One hundred and eighty-one thousand inhabitants in Brazil who were infected are being treated.",
+   "hyp": "181,000 inhabitants in Brazil who were infected of being treated.",
+   "wer": 0.1
+  },
+  {
+   "file": "00238.npy",
+   "speaker": "6eadb22dab2a",
+   "ref": "Much of her work has focused on the edition and translation of Byzantine texts.",
+   "hyp": "Much of her work has focused on the tradition and translation of Byzantine texts.",
+   "wer": 0.071
+  },
+  {
+   "file": "00239.npy",
+   "speaker": "ccd20bfc67c1",
+   "ref": "Have no doubt, Libya is united.",
+   "hyp": "Have no doubt, Libya is united.",
+   "wer": 0.0
+  },
+  {
+   "file": "00240.npy",
+   "speaker": "323dad2cece6",
+   "ref": "Medjuck was born in Fredericton, New Brunswick, Canada.",
+   "hyp": "The magic was born in Frederick 10, New Brunswick, Canada.",
+   "wer": 0.5
+  },
+  {
+   "file": "00241.npy",
+   "speaker": "323dad2cece6",
+   "ref": "In two-party systems, a paper candidate may also be known as token opposition.",
+   "hyp": "In two-party systems, a favorite candidate may also be known as Tobin Opposition.",
+   "wer": 0.143
+  },
+  {
+   "file": "00242.npy",
+   "speaker": "323dad2cece6",
+   "ref": "Hellman adapted it from Burt Blechman's novel How Much?",
+   "hyp": "Hellman adapted it from both Bletchman's novel How Much.",
+   "wer": 0.2
+  },
+  {
+   "file": "00243.npy",
+   "speaker": "d33107bd6e73",
+   "ref": "Toll roads are roads on which a toll authority collects a fee for use.",
+   "hyp": "Toll roads are roads on which a toll authority collects the fee for use.",
+   "wer": 0.071
+  },
+  {
+   "file": "00244.npy",
+   "speaker": "d33107bd6e73",
+   "ref": "He was known as fiercely competitive, and was involved in several bench-clearing brawls.",
+   "hyp": "He was known as fiercely competitive and was involved in several bench-clearing brawls.",
+   "wer": 0.0
+  },
+  {
+   "file": "00245.npy",
+   "speaker": "d33107bd6e73",
+   "ref": "Much of their following was in Europe.",
+   "hyp": "Much of their following was in Europe.",
+   "wer": 0.0
+  },
+  {
+   "file": "00246.npy",
+   "speaker": "d33107bd6e73",
+   "ref": "The city is home to the Hebron Brick Company.",
+   "hyp": "The city is home to the Habron Brick Company.",
+   "wer": 0.111
+  },
+  {
+   "file": "00247.npy",
+   "speaker": "d3f3e6792971",
+   "ref": "There is belief that the Sable Island horses were introduced by him.",
+   "hyp": "There is belief that the sable island horses were introduced by him.",
+   "wer": 0.0
+  },
+  {
+   "file": "00248.npy",
+   "speaker": "21de99683e13",
+   "ref": "This comarca is located in the southeastern corner of the Huesca province.",
+   "hyp": "This Komarka is located in the southeastern corner of the Hiuska province.",
+   "wer": 0.167
+  },
+  {
+   "file": "00249.npy",
+   "speaker": "21de99683e13",
+   "ref": "South Tipperary County Council was the local authority for the county.",
+   "hyp": "South Tipperay County Council for the local authority for the county.",
+   "wer": 0.182
+  },
+  {
+   "file": "00250.npy",
+   "speaker": "21de99683e13",
+   "ref": "He spent most of his remaining life in Trinidad and Tobago.",
+   "hyp": "He spent most of his remaining life in Trinidad and Tobago.",
+   "wer": 0.0
+  },
+  {
+   "file": "00251.npy",
+   "speaker": "21de99683e13",
+   "ref": "Governor Spotswood used a portion of this to pay for the entire operation.",
+   "hyp": "Governors would choose a portion of this to pay for the entire operation.",
+   "wer": 0.231
+  },
+  {
+   "file": "00252.npy",
+   "speaker": "21de99683e13",
+   "ref": "Cabeo's second publication was a commentary on Aristotle's \"Meteorology\".",
+   "hyp": "Cabio's second publication was a commentary on Aristotle's meteorology.",
+   "wer": 0.091
+  },
+  {
+   "file": "00253.npy",
+   "speaker": "21de99683e13",
+   "ref": "Productive excavations in one area would suggest that land nearby would also be productive.",
+   "hyp": "Productive excavations in one area, such as that land nearby, would also be productive.",
+   "wer": 0.143
+  },
+  {
+   "file": "00254.npy",
+   "speaker": "21de99683e13",
+   "ref": "Thus, it is relatively long, narrow, and very mountainous.",
+   "hyp": "Thus it is relatively long, narrow and very mountainous.",
+   "wer": 0.0
+  },
+  {
+   "file": "00255.npy",
+   "speaker": "21de99683e13",
+   "ref": "Then they squeaked with joy!",
+   "hyp": "Then they squeaked with joy.",
+   "wer": 0.0
+  },
+  {
+   "file": "00256.npy",
+   "speaker": "21de99683e13",
+   "ref": "The lyrics are slightly modified.",
+   "hyp": "The lyrics are slightly modified.",
+   "wer": 0.0
+  },
+  {
+   "file": "00257.npy",
+   "speaker": "21de99683e13",
+   "ref": "Following his run on \"Spawn\" he has done more work with Marvel.",
+   "hyp": "Following his run on spawn, he has done more work with Marvel.",
+   "wer": 0.0
+  },
+  {
+   "file": "00258.npy",
+   "speaker": "21de99683e13",
+   "ref": "Wireless Internet access is available throughout the building.",
+   "hyp": "Wireless Internet access is available throughout the building.",
+   "wer": 0.0
+  },
+  {
+   "file": "00259.npy",
+   "speaker": "21de99683e13",
+   "ref": "Cy Denneny was born in Farran's Point, Ontario, near Cornwall.",
+   "hyp": "Sai Dhanani was born in Ferenc Point, Ontario near Cornwall.",
+   "wer": 0.364
+  },
+  {
+   "file": "00260.npy",
+   "speaker": "83837c65a801",
+   "ref": "The benefit to the gazelle is twofold.",
+   "hyp": "The benefit to the gazelle is 2%.",
+   "wer": 0.143
+  },
+  {
+   "file": "00261.npy",
+   "speaker": "5a3fa09d2ad5",
+   "ref": "But do not imagine that I want to influence you.",
+   "hyp": "But do not imagine that I want to influence you.",
+   "wer": 0.0
+  },
+  {
+   "file": "00262.npy",
+   "speaker": "73f9f5e27501",
+   "ref": "Shortly afterwards, he was transferred to Saints Peter and Paul Cathedral, also in Indianapolis.",
+   "hyp": "Shortly afterwards, he was transferred to St. Peter and Paul Cathedral, also in Indianapolis.",
+   "wer": 0.071
+  },
+  {
+   "file": "00263.npy",
+   "speaker": "7e1b010fcb8f",
+   "ref": "In black and white, of course — not like this.",
+   "hyp": "In black and white, of course not like this.",
+   "wer": 0.0
+  },
+  {
+   "file": "00264.npy",
+   "speaker": "7e1b010fcb8f",
+   "ref": "The headmaster was in his garden.",
+   "hyp": "That muster wasn't his garden.",
+   "wer": 0.5
+  },
+  {
+   "file": "00265.npy",
+   "speaker": "7e1b010fcb8f",
+   "ref": "On the other hand, it also has some hills.",
+   "hyp": "On the other hand, it also has something.",
+   "wer": 0.222
+  },
+  {
+   "file": "00266.npy",
+   "speaker": "6035fc89697e",
+   "ref": "He is known as one of the major progenitors of cultural history.",
+   "hyp": "He is known as one of the major progenitors of cultural history.",
+   "wer": 0.0
+  },
+  {
+   "file": "00267.npy",
+   "speaker": "6035fc89697e",
+   "ref": "It is estimated that under a hundred of these specialised cameras were constructed.",
+   "hyp": "It is estimated that under 100 of these specialized cameras were constructed.",
+   "wer": 0.077
+  },
+  {
+   "file": "00268.npy",
+   "speaker": "6035fc89697e",
+   "ref": "It is located in the northwestern corner of Lahore, adjacent to the Walled City.",
+   "hyp": "It is located in the northwestern corner of Lahore adjacent to the Valad city.",
+   "wer": 0.071
+  },
+  {
+   "file": "00269.npy",
+   "speaker": "12190b2016c0",
+   "ref": "It was about a young married couple and Masina played 'Pallina', the wife.",
+   "hyp": "It was about a young married couple and Masina played Palina, the wife.",
+   "wer": 0.077
+  },
+  {
+   "file": "00270.npy",
+   "speaker": "12190b2016c0",
+   "ref": "The river begins as two individual streams.",
+   "hyp": "The river begins as two individual streams.",
+   "wer": 0.0
+  },
+  {
+   "file": "00271.npy",
+   "speaker": "12190b2016c0",
+   "ref": "One such scheme is tf-idf.",
+   "hyp": "One set scheme is BF-IBF.",
+   "wer": 0.5
+  },
+  {
+   "file": "00272.npy",
+   "speaker": "12190b2016c0",
+   "ref": "It is sold under a number of trade names, including \"Hilfol\", \"Kelthane\" and \"Acarin\".",
+   "hyp": "It is sold under a number of trade names including Hillsall, Kelthand and Akkarven.",
+   "wer": 0.214
+  },
+  {
+   "file": "00273.npy",
+   "speaker": "12190b2016c0",
+   "ref": "It was listed on the London Stock Exchange.",
+   "hyp": "It was listed on the London Stock Exchange.",
+   "wer": 0.0
+  },
+  {
+   "file": "00274.npy",
+   "speaker": "858f09e83475",
+   "ref": "The location was chosen because it had a reliable water supply.",
+   "hyp": "The location was chosen because each had a real-life spot to survive.",
+   "wer": 0.545
+  },
+  {
+   "file": "00275.npy",
+   "speaker": "9efe9b164c1f",
+   "ref": "The hurricane caused extensive damage to fishing and farming communities in northeastern Mexico.",
+   "hyp": "The hurricane caused extensive damage to fishing and farming communities in North Christian Mexico.",
+   "wer": 0.154
+  },
+  {
+   "file": "00276.npy",
+   "speaker": "4df5e8746ce7",
+   "ref": "Children have no voice or attention in terms of global responses to climate change.",
+   "hyp": "Children have no voice or attention in terms of global responses to climate change.",
+   "wer": 0.0
+  },
+  {
+   "file": "00277.npy",
+   "speaker": "3619dea7b0bf",
+   "ref": "He has an older son, Rashaun, and a younger son, Tylon.",
+   "hyp": "He has an older son, Roshwan, and a younger son, Thailand.",
+   "wer": 0.182
+  },
+  {
+   "file": "00278.npy",
+   "speaker": "36f42eee0768",
+   "ref": "No teams received byes in the tournament.",
+   "hyp": "No teams received a buy in the tournament.",
+   "wer": 0.286
+  },
+  {
+   "file": "00279.npy",
+   "speaker": "36f42eee0768",
+   "ref": "Is the final season really not going to include another heist?",
+   "hyp": "Is the final season really not going to include another haste?",
+   "wer": 0.091
+  },
+  {
+   "file": "00280.npy",
+   "speaker": "36f42eee0768",
+   "ref": "It remains the largest payments processor in the region.",
+   "hyp": "It remains the largest payments processor in the region.",
+   "wer": 0.0
+  },
+  {
+   "file": "00281.npy",
+   "speaker": "36f42eee0768",
+   "ref": "Upon release the album received generally positive reviews among critics.",
+   "hyp": "Upon release, the album received generally positive reviews among critics.",
+   "wer": 0.0
+  },
+  {
+   "file": "00282.npy",
+   "speaker": "36f42eee0768",
+   "ref": "The group also includes individual members.",
+   "hyp": "The group also includes individual members.",
+   "wer": 0.0
+  },
+  {
+   "file": "00283.npy",
+   "speaker": "36f42eee0768",
+   "ref": "He lives with his family in Langenfeld (Rhineland).",
+   "hyp": "He lives with his family in Langdonfield, Finland.",
+   "wer": 0.286
+  },
+  {
+   "file": "00284.npy",
+   "speaker": "36f42eee0768",
+   "ref": "Towards the end of her playing career she also served as team captain.",
+   "hyp": "Towards the end of her playing career, she also served as team captain.",
+   "wer": 0.0
+  },
+  {
+   "file": "00285.npy",
+   "speaker": "901ee5d7bae4",
+   "ref": "Due to its elevation, strong winds and fog occur throughout the year.",
+   "hyp": "Due to its elevation, strong winds and fog occur throughout the year.",
+   "wer": 0.0
+  },
+  {
+   "file": "00286.npy",
+   "speaker": "c1f88403a5c3",
+   "ref": "A classic survival story, told partly through flashbacks to Zachary Bass's past.",
+   "hyp": "A classic survival story told partly through flashbacks to Zachary Bass's past.",
+   "wer": 0.0
+  },
+  {
+   "file": "00287.npy",
+   "speaker": "9e8024f444d0",
+   "ref": "Gradually they included other types of development technologies to expand their portfolio.",
+   "hyp": "Gradually they included other types of development technologies to expand their portfolio.",
+   "wer": 0.0
+  },
+  {
+   "file": "00288.npy",
+   "speaker": "5b4c07865008",
+   "ref": "An eclectic group of musicians and actors perform for a group of tourists.",
+   "hyp": "An eclectic group of musicians and actors perform for a group of tourists.",
+   "wer": 0.0
+  },
+  {
+   "file": "00289.npy",
+   "speaker": "5b4c07865008",
+   "ref": "The children watched the young boy write on the orange paper.",
+   "hyp": "The children was the young boy right on the orange people.",
+   "wer": 0.273
+  },
+  {
+   "file": "00290.npy",
+   "speaker": "5b4c07865008",
+   "ref": "A woman selling food items by the roadside.",
+   "hyp": "People then selling poor items by the roadside.",
+   "wer": 0.375
+  },
+  {
+   "file": "00291.npy",
+   "speaker": "5b4c07865008",
+   "ref": "A football player is being tackled by the rival team.",
+   "hyp": "Football player is being tackled by the rival team.",
+   "wer": 0.1
+  },
+  {
+   "file": "00292.npy",
+   "speaker": "5b4c07865008",
+   "ref": "The man in the gray shirt has a blue baseball cap on.",
+   "hyp": "The man in the grey shirt has a blue baseball cap on.",
+   "wer": 0.0
+  },
+  {
+   "file": "00293.npy",
+   "speaker": "5b4c07865008",
+   "ref": "A blond boy wearing a green shirt is running after a flying toy.",
+   "hyp": "A blonde cry wearing a green shirt is running after a flying tire.",
+   "wer": 0.231
+  },
+  {
+   "file": "00294.npy",
+   "speaker": "5b4c07865008",
+   "ref": "A large tan dog is running with a green item in its mouth",
+   "hyp": "A large tent dock is running with the green item in its mouth.",
+   "wer": 0.231
+  },
+  {
+   "file": "00295.npy",
+   "speaker": "fd564171fb7e",
+   "ref": "Both book and series were titled \"The Legacy of Reginald Perrin\".",
+   "hyp": "Both books and series were titled The Legacy of Regional Parade.",
+   "wer": 0.273
+  },
+  {
+   "file": "00296.npy",
+   "speaker": "2134733445f8",
+   "ref": "David is responsible for managing the China Media Project website.",
+   "hyp": "David is responsible for managing the China media to get the site.",
+   "wer": 0.4
+  },
+  {
+   "file": "00297.npy",
+   "speaker": "32d5eabd1bb0",
+   "ref": "To reduce pain, heat can be applied to the affected side of the face.",
+   "hyp": "To reduce paint, heat can be applied to the affected side of the face.",
+   "wer": 0.071
+  },
+  {
+   "file": "00298.npy",
+   "speaker": "02a40eed38bf",
+   "ref": "Murom is the nearest rural locality.",
+   "hyp": "Moram is a nearest rural locality.",
+   "wer": 0.333
+  },
+  {
+   "file": "00299.npy",
+   "speaker": "85d977a4b1a4",
+   "ref": "In his later years, however, he became a staunch opponent of gay rights.",
+   "hyp": "In his later years, however, he became a staunch opponent of gay rights.",
+   "wer": 0.0
+  },
+  {
+   "file": "00300.npy",
+   "speaker": "85d977a4b1a4",
+   "ref": "I also cook and clean.",
+   "hyp": "I also cook and clean.",
+   "wer": 0.0
+  },
+  {
+   "file": "00301.npy",
+   "speaker": "ff4fe35dc5ab",
+   "ref": "The other agent was William \"Rip\" Robertson.",
+   "hyp": "The other agent was William Ripp Robertson.",
+   "wer": 0.143
+  },
+  {
+   "file": "00302.npy",
+   "speaker": "ff4fe35dc5ab",
+   "ref": "This course is usually arranged by the club when enough interested members have gathered.",
+   "hyp": "This course is usually arranged by the club when enough interested members have gathered.",
+   "wer": 0.0
+  },
+  {
+   "file": "00303.npy",
+   "speaker": "ff4fe35dc5ab",
+   "ref": "She has no white wing patches.",
+   "hyp": "She has no white wing patches.",
+   "wer": 0.0
+  },
+  {
+   "file": "00304.npy",
+   "speaker": "12363877b62e",
+   "ref": "Intensive antisubmarine training was her major occupation during periods between deployment.",
+   "hyp": "Intensive anti-submarine training was her major occupation during PES between deployment.",
+   "wer": 0.273
+  },
+  {
+   "file": "00305.npy",
+   "speaker": "12363877b62e",
+   "ref": "Bucky Katt is Rob's selfish and cynical Siamese Cat.",
+   "hyp": "Bucky cat is Rob's selfish and cynical simile cat.",
+   "wer": 0.2
+  },
+  {
+   "file": "00306.npy",
+   "speaker": "12363877b62e",
+   "ref": "The flag of Ontario is a defaced Red Ensign.",
+   "hyp": "The flag of Ontario is defaced red and fine.",
+   "wer": 0.333
+  },
+  {
+   "file": "00307.npy",
+   "speaker": "12363877b62e",
+   "ref": "The dog, Bimbo, had previously appeared in \"The Goodies\".",
+   "hyp": "The dog, Bimbo, had previously appeared in the goodies.",
+   "wer": 0.0
+  },
+  {
+   "file": "00308.npy",
+   "speaker": "12363877b62e",
+   "ref": "His religion is the old rationalist one.",
+   "hyp": "His religion is the old nationalist one.",
+   "wer": 0.143
+  },
+  {
+   "file": "00309.npy",
+   "speaker": "12363877b62e",
+   "ref": "Bowen had an enduring love of cricket, and played regularly.",
+   "hyp": "Bowen had an enduring love of cricket and played regularly.",
+   "wer": 0.0
+  },
+  {
+   "file": "00310.npy",
+   "speaker": "12363877b62e",
+   "ref": "This is Angie's last appearance.",
+   "hyp": "This is Enge's last appearance.",
+   "wer": 0.167
+  },
+  {
+   "file": "00311.npy",
+   "speaker": "12363877b62e",
+   "ref": "The site is just south and east of Allatoona Pass.",
+   "hyp": "The site is just south and east of Alatunar Pass.",
+   "wer": 0.1
+  },
+  {
+   "file": "00312.npy",
+   "speaker": "12363877b62e",
+   "ref": "At first, he worked as a painter, illustrator and bookbinder in an artisanal fashion.",
+   "hyp": "At first he worked as a painter, illustrator and book binder in an artisanal fashion.",
+   "wer": 0.143
+  },
+  {
+   "file": "00313.npy",
+   "speaker": "12363877b62e",
+   "ref": "She was therefore often referred to as Crown Princess of Denmark.",
+   "hyp": "She was therefore referred to as Crown Princess of Denmark.",
+   "wer": 0.091
+  },
+  {
+   "file": "00314.npy",
+   "speaker": "12363877b62e",
+   "ref": "His men also fought at the subsequent Battle of Antietam.",
+   "hyp": "His men also fought at the subsequent battle of NTA town.",
+   "wer": 0.2
+  },
+  {
+   "file": "00315.npy",
+   "speaker": "12363877b62e",
+   "ref": "Home Depot uses the technique with larger suppliers of manufactured goods.",
+   "hyp": "Home. Report uses the technique with large supplier home manufactured goods.",
+   "wer": 0.364
+  },
+  {
+   "file": "00316.npy",
+   "speaker": "12363877b62e",
+   "ref": "There is also a long history of special philosophical use of this term.",
+   "hyp": "There is also a long history of a special philosophy which is used for this term.",
+   "wer": 0.462
+  },
+  {
+   "file": "00317.npy",
+   "speaker": "53d9cf3912f2",
+   "ref": "Maranatha's academic philosophy combines a Bible college environment with a liberal arts focus.",
+   "hyp": "Meranatis Academic-Philosophical Bonds of Bible College Environment with the Liberal Arts Focus",
+   "wer": 0.429
+  },
+  {
+   "file": "00318.npy",
+   "speaker": "53d9cf3912f2",
+   "ref": "He was a close friend of Leslie Stephen from his undergraduate studies at Cambridge.",
+   "hyp": "He was a craftsman of Leslie Stefan from his undergraduate studies at Cambridge.",
+   "wer": 0.214
+  },
+  {
+   "file": "00319.npy",
+   "speaker": "53d9cf3912f2",
+   "ref": "Lindeland is the daughter-in-law of actress-dancer Cyd Charisse.",
+   "hyp": "Lindland is the doting law of Eucharist dance to fit Karris.",
+   "wer": 0.727
+  },
+  {
+   "file": "00320.npy",
+   "speaker": "acefbb332db5",
+   "ref": "The seeds are eaten as a cereal grain.",
+   "hyp": "The seeds are eaten as a cereal grain.",
+   "wer": 0.0
+  },
+  {
+   "file": "00321.npy",
+   "speaker": "acefbb332db5",
+   "ref": "Over one thousand places are named.",
+   "hyp": "over 1000 places are named",
+   "wer": 0.0
+  },
+  {
+   "file": "00322.npy",
+   "speaker": "acefbb332db5",
+   "ref": "Albertson graduated from the New England School of Speech and Expression.",
+   "hyp": "Albert Søn graduated from the New England School of Speech and Expression.",
+   "wer": 0.182
+  },
+  {
+   "file": "00323.npy",
+   "speaker": "acefbb332db5",
+   "ref": "Later, they began using scraps from the manufacturing process to make dollhouse furniture.",
+   "hyp": "Later they began using scraps from the manufacturing process to make dot-hubs for nature.",
+   "wer": 0.308
+  },
+  {
+   "file": "00324.npy",
+   "speaker": "acefbb332db5",
+   "ref": "At most universities remote sensing is associated with Geography departments.",
+   "hyp": "At most universities remote sensing is associated with geography departments.",
+   "wer": 0.0
+  },
+  {
+   "file": "00325.npy",
+   "speaker": "acefbb332db5",
+   "ref": "However, Jack West and his team's plane return to stop them.",
+   "hyp": "However, Jack West and his team's plane returned to Stoppe.",
+   "wer": 0.25
+  },
+  {
+   "file": "00326.npy",
+   "speaker": "acefbb332db5",
+   "ref": "While underground, the movement continued to publish their newspaper \"Russian order\".",
+   "hyp": "While under ground, the movement continued to publish their newspaper, Russian order.",
+   "wer": 0.182
+  },
+  {
+   "file": "00327.npy",
+   "speaker": "acefbb332db5",
+   "ref": "They range from slices of life to mild social commentary and humour.",
+   "hyp": "They range from slice of life to mild social commentary on humans.",
+   "wer": 0.25
+  },
+  {
+   "file": "00328.npy",
+   "speaker": "acefbb332db5",
+   "ref": "Among these was a strong bond to the Clan Burnett of Leys.",
+   "hyp": "Among these was a strong bond to the cland burnet of place.",
+   "wer": 0.25
+  },
+  {
+   "file": "00329.npy",
+   "speaker": "acefbb332db5",
+   "ref": "The opposite of demobilization is mobilization.",
+   "hyp": "The opposite of demobilization is mobilization.",
+   "wer": 0.0
+  },
+  {
+   "file": "00330.npy",
+   "speaker": "acefbb332db5",
+   "ref": "The perfect closure can be used in a test for separability.",
+   "hyp": "The process closure can be used in a transfer capability.",
+   "wer": 0.364
+  },
+  {
+   "file": "00331.npy",
+   "speaker": "acefbb332db5",
+   "ref": "Among the private community offerings are a nine-hole golf course and three tennis courts.",
+   "hyp": "Among the private community offerings are a nine-hole course course and three tennis course.",
+   "wer": 0.133
+  },
+  {
+   "file": "00332.npy",
+   "speaker": "acefbb332db5",
+   "ref": "This gave rise to the use of heap storage and some memory management routines.",
+   "hyp": "This gives us the use of heat storage and some memory management keys.",
+   "wer": 0.357
+  },
+  {
+   "file": "00333.npy",
+   "speaker": "acefbb332db5",
+   "ref": "Many well known performers got their start as lounge singers and musicians.",
+   "hyp": "Many well-known performers got to start at large figures and musicians.",
+   "wer": 0.333
+  },
+  {
+   "file": "00334.npy",
+   "speaker": "acefbb332db5",
+   "ref": "The dance is a variation on a conga line.",
+   "hyp": "The dance is ready for the next one.",
+   "wer": 0.667
+  },
+  {
+   "file": "00335.npy",
+   "speaker": "acefbb332db5",
+   "ref": "There will also be an aptitude test on Math and English.",
+   "hyp": "There will also be an access on maximum English.",
+   "wer": 0.364
+  },
+  {
+   "file": "00336.npy",
+   "speaker": "acefbb332db5",
+   "ref": "It is thus a specific form of forced perspective.",
+   "hyp": "It is thus a specific form of force perspective.",
+   "wer": 0.111
+  },
+  {
+   "file": "00337.npy",
+   "speaker": "acefbb332db5",
+   "ref": "This was promptly denied by the White House.",
+   "hyp": "This was sponsored by the White House.",
+   "wer": 0.25
+  },
+  {
+   "file": "00338.npy",
+   "speaker": "acefbb332db5",
+   "ref": "There is a golf club.",
+   "hyp": "There's a golf club.",
+   "wer": 0.0
+  },
+  {
+   "file": "00339.npy",
+   "speaker": "acefbb332db5",
+   "ref": "Deliveries started one month later.",
+   "hyp": "Delivery started one month later.",
+   "wer": 0.2
+  },
+  {
+   "file": "00340.npy",
+   "speaker": "6bf225a41071",
+   "ref": "The town changed very little over the years.",
+   "hyp": "The town changed very little over the years.",
+   "wer": 0.0
+  },
+  {
+   "file": "00341.npy",
+   "speaker": "c2369f2ab0cc",
+   "ref": "However, Gus is under the control of his wealthy, upper-class father.",
+   "hyp": "However, Gus is under the control of his wealthy upper class father.",
+   "wer": 0.0
+  },
+  {
+   "file": "00342.npy",
+   "speaker": "c2369f2ab0cc",
+   "ref": "He continues to publish his financial accounts on his website.",
+   "hyp": "He continues to publish his financial accounts on his website.",
+   "wer": 0.0
+  },
+  {
+   "file": "00343.npy",
+   "speaker": "c2369f2ab0cc",
+   "ref": "However, he is not considered an official member.",
+   "hyp": "However, he is not considered an official member.",
+   "wer": 0.0
+  },
+  {
+   "file": "00344.npy",
+   "speaker": "c2369f2ab0cc",
+   "ref": "The entire coastline consists of rocky cliffs.",
+   "hyp": "The entire coastline consists of rocky cliffs.",
+   "wer": 0.0
+  },
+  {
+   "file": "00345.npy",
+   "speaker": "c2369f2ab0cc",
+   "ref": "Thus, Finland became a republic.",
+   "hyp": "Thus Finland became a republic.",
+   "wer": 0.0
+  },
+  {
+   "file": "00346.npy",
+   "speaker": "c2369f2ab0cc",
+   "ref": "Viberate, the band's second album, was also released on Tommy Boy.",
+   "hyp": "Vibrate, the band's second album, was also released on Tommy Boy.",
+   "wer": 0.083
+  },
+  {
+   "file": "00347.npy",
+   "speaker": "c2369f2ab0cc",
+   "ref": "Before that Ingria received newspapers mostly from Viborg.",
+   "hyp": "Before that, Ingrid received newspapers mostly from ViBoard.",
+   "wer": 0.25
+  },
+  {
+   "file": "00348.npy",
+   "speaker": "c2369f2ab0cc",
+   "ref": "The print shop provides technicians skilled in the process; the artist provides the art.",
+   "hyp": "The print shop provides technicians skilled in the process. The artist provides the art.",
+   "wer": 0.0
+  },
+  {
+   "file": "00349.npy",
+   "speaker": "55bd8cafa17c",
+   "ref": "The find buffer is system wide.",
+   "hyp": "Defined buffer is system-wide.",
+   "wer": 0.333
+  },
+  {
+   "file": "00350.npy",
+   "speaker": "e3397f9b7805",
+   "ref": "The Minister for International Cooperation was responsible for the agency.",
+   "hyp": "The Minister for International Cooperation was responsible for the agency.",
+   "wer": 0.0
+  },
+  {
+   "file": "00351.npy",
+   "speaker": "e3397f9b7805",
+   "ref": "Throngs of men began groping the women as they exposed themselves.",
+   "hyp": "Sounds of men begin dropping the woman as they exposed themselves.",
+   "wer": 0.364
+  },
+  {
+   "file": "00352.npy",
+   "speaker": "e3397f9b7805",
+   "ref": "The Minister for International Cooperation was responsible for the agency.",
+   "hyp": "The Minister for International Cooperation was responsible for the agency.",
+   "wer": 0.0
+  },
+  {
+   "file": "00353.npy",
+   "speaker": "e3397f9b7805",
+   "ref": "The primary target was the high school graduate but college girls were also recruited.",
+   "hyp": "The primary target was the high school graduate but college girls were also recruited.",
+   "wer": 0.0
+  },
+  {
+   "file": "00354.npy",
+   "speaker": "e3397f9b7805",
+   "ref": "Home was born in South London.",
+   "hyp": "home was born in South London",
+   "wer": 0.0
+  },
+  {
+   "file": "00355.npy",
+   "speaker": "e3397f9b7805",
+   "ref": "It is reminiscent of a Native American ceremonial headdress.",
+   "hyp": "It is reminiscent of a Native American ceremonial head rise.",
+   "wer": 0.222
+  },
+  {
+   "file": "00356.npy",
+   "speaker": "e3397f9b7805",
+   "ref": "Moen's first album for Hosanna!",
+   "hyp": "Mouin first album for Osana",
+   "wer": 0.5
+  },
+  {
+   "file": "00357.npy",
+   "speaker": "e3397f9b7805",
+   "ref": "Testing radio range is often a large component to these hobbies.",
+   "hyp": "Testing radio range is often a large component to these hobbies.",
+   "wer": 0.0
+  },
+  {
+   "file": "00358.npy",
+   "speaker": "e3397f9b7805",
+   "ref": "'Rolling Stone' is about the loss of innocence and the harshness of experience.",
+   "hyp": "A rolling stone is about the loss of innocence and the harshness of experience.",
+   "wer": 0.077
+  },
+  {
+   "file": "00359.npy",
+   "speaker": "e3397f9b7805",
+   "ref": "Wentworth Park, which features a greyhound racing track, is on the border with Ultimo.",
+   "hyp": "The Wentworth Park which features a greyhound racing track is on the border with Ultima.",
+   "wer": 0.143
+  },
+  {
+   "file": "00360.npy",
+   "speaker": "e3397f9b7805",
+   "ref": "Examples of his legacy are scattered from coast to coast throughout America.",
+   "hyp": "Examples of his legacy are scattered from coast to coast throughout America.",
+   "wer": 0.0
+  },
+  {
+   "file": "00361.npy",
+   "speaker": "e3397f9b7805",
+   "ref": "It has a delicate fragrance similar to fresh flowers.",
+   "hyp": "It has a delicate fragrance similar to fresh flowers.",
+   "wer": 0.0
+  },
+  {
+   "file": "00362.npy",
+   "speaker": "66a7061e6abf",
+   "ref": "There is no mention in the Neal Foulds page with regard to his family.",
+   "hyp": "There is no mention in the meal falls page with regard to his family.",
+   "wer": 0.143
+  },
+  {
+   "file": "00363.npy",
+   "speaker": "a6fe3b7fdd1a",
+   "ref": "He was faithful to these principles for the remainder of his life.",
+   "hyp": "He was faithful to these principles for the remainder of his life.",
+   "wer": 0.0
+  },
+  {
+   "file": "00364.npy",
+   "speaker": "a6fe3b7fdd1a",
+   "ref": "The work was left incomplete at the author's death.",
+   "hyp": "The work was left incomplete at the author's desk.",
+   "wer": 0.1
+  },
+  {
+   "file": "00365.npy",
+   "speaker": "a6fe3b7fdd1a",
+   "ref": "The railway owns a number of historic carriages from other railways.",
+   "hyp": "The railway owns a number of historic carriages from other railways.",
+   "wer": 0.0
+  },
+  {
+   "file": "00366.npy",
+   "speaker": "a6fe3b7fdd1a",
+   "ref": "The village most likely was named after the Cumberland Road.",
+   "hyp": "The village most likely was named after the Cumberland Row.",
+   "wer": 0.1
+  },
+  {
+   "file": "00367.npy",
+   "speaker": "a6fe3b7fdd1a",
+   "ref": "There is a food market in the town on Sundays.",
+   "hyp": "There is a food market in the town on Sundays.",
+   "wer": 0.0
+  },
+  {
+   "file": "00368.npy",
+   "speaker": "a6fe3b7fdd1a",
+   "ref": "Surely I shall go back and take the orphan boy and accept him.",
+   "hyp": "Show the eyeshadow bag and take the open boy and accept him.",
+   "wer": 0.462
+  },
+  {
+   "file": "00369.npy",
+   "speaker": "a6fe3b7fdd1a",
+   "ref": "The group disbanded the following year.",
+   "hyp": "The group disbanded the following year.",
+   "wer": 0.0
+  },
+  {
+   "file": "00370.npy",
+   "speaker": "a6fe3b7fdd1a",
+   "ref": "Each family line has to be traced separately.",
+   "hyp": "Each family line has to be traced separately.",
+   "wer": 0.0
+  },
+  {
+   "file": "00371.npy",
+   "speaker": "a6fe3b7fdd1a",
+   "ref": "He was faithful to these principles for the remainder of his life.",
+   "hyp": "He was faithful to these principles for the remainder of his life.",
+   "wer": 0.0
+  },
+  {
+   "file": "00372.npy",
+   "speaker": "a6fe3b7fdd1a",
+   "ref": "Also located on the island are Blue Park and Tower Park.",
+   "hyp": "Also located on the island of Blue Park and Tower Park.",
+   "wer": 0.091
+  },
+  {
+   "file": "00373.npy",
+   "speaker": "a6fe3b7fdd1a",
+   "ref": "That first year only two students enrolled.",
+   "hyp": "That first year, only two students enrolled.",
+   "wer": 0.0
+  },
+  {
+   "file": "00374.npy",
+   "speaker": "a6fe3b7fdd1a",
+   "ref": "And, no, it wasn't built in huge numbers.",
+   "hyp": "And no, it wasn't built in huge numbers.",
+   "wer": 0.0
+  },
+  {
+   "file": "00375.npy",
+   "speaker": "a6fe3b7fdd1a",
+   "ref": "The best-known recording of this song was recorded by Dinah Shore.",
+   "hyp": "The best-known recording of this song was recorded by Dinah Shore.",
+   "wer": 0.0
+  },
+  {
+   "file": "00376.npy",
+   "speaker": "a6fe3b7fdd1a",
+   "ref": "The Klock family were early settlers.",
+   "hyp": "The clock family were early settlers.",
+   "wer": 0.167
+  },
+  {
+   "file": "00377.npy",
+   "speaker": "a6fe3b7fdd1a",
+   "ref": "Then, her role fell through.",
+   "hyp": "Then her role fails soon.",
+   "wer": 0.4
+  },
+  {
+   "file": "00378.npy",
+   "speaker": "d74cceb4c75f",
+   "ref": "Their uniform is Blue which is different from the Police that wear Brown.",
+   "hyp": "Their uniform is blue which is different from the police that wear brown.",
+   "wer": 0.0
+  },
+  {
+   "file": "00379.npy",
+   "speaker": "d74cceb4c75f",
+   "ref": "He built audio equipment upon which he taped his early solo recordings.",
+   "hyp": "He built audio equipment upon which he tapped his early solo recordings.",
+   "wer": 0.083
+  },
+  {
+   "file": "00380.npy",
+   "speaker": "d74cceb4c75f",
+   "ref": "Roman bath-houses were also provided for private villas, town houses, and forts.",
+   "hyp": "Roman bathhouses were also provided for private villas, townhouses and forts.",
+   "wer": 0.308
+  },
+  {
+   "file": "00381.npy",
+   "speaker": "82d0e533baa1",
+   "ref": "The floor is generally level, with some areas of irregularity to the south.",
+   "hyp": "The floor is generally level with some areas of irregularity to the south.",
+   "wer": 0.0
+  },
+  {
+   "file": "00382.npy",
+   "speaker": "3ad3e9f9fab1",
+   "ref": "Ridel also co-founded the Talent Bootcamp, in which she coaches young aspiring musical artists.",
+   "hyp": "Wigil also co-founded the talent boot camp in which she coaches young aspiring musical artists.",
+   "wer": 0.2
+  },
+  {
+   "file": "00383.npy",
+   "speaker": "3ad3e9f9fab1",
+   "ref": "The tournament is open to age groups anywhere from third grade to adult.",
+   "hyp": "The tournament is open to each group anywhere from third grade to adult.",
+   "wer": 0.154
+  },
+  {
+   "file": "00384.npy",
+   "speaker": "5a5dc46d22c1",
+   "ref": "Forty congregations elected not to join, and subsequently formed the Fellowship of Congregational Churches.",
+   "hyp": "40 congregations elected not to join and subsequently formed the fellowship of congregational churches.",
+   "wer": 0.0
+  },
+  {
+   "file": "00385.npy",
+   "speaker": "c94576246329",
+   "ref": "Bacteria are grown under favourable conditions.",
+   "hyp": "Bacteria are grown under favorable conditions.",
+   "wer": 0.0
+  },
+  {
+   "file": "00386.npy",
+   "speaker": "b0387daa8009",
+   "ref": "The shirts sold out many times over.",
+   "hyp": "The shirt sold out many times over.",
+   "wer": 0.143
+  },
+  {
+   "file": "00387.npy",
+   "speaker": "b0387daa8009",
+   "ref": "This is used, for instance, when a retail establishment wants to close stores.",
+   "hyp": "This is used, for instance, when a retail establishment wants to close doors.",
+   "wer": 0.077
+  },
+  {
+   "file": "00388.npy",
+   "speaker": "8c321af8ad35",
+   "ref": "It is the fifth busiest station on the network.",
+   "hyp": "It is the fifth business station on the network.",
+   "wer": 0.111
+  },
+  {
+   "file": "00389.npy",
+   "speaker": "8c321af8ad35",
+   "ref": "The conning tower had thick sides.",
+   "hyp": "The conic towel had thick sides.",
+   "wer": 0.333
+  },
+  {
+   "file": "00390.npy",
+   "speaker": "8c321af8ad35",
+   "ref": "It can be played by two to eight players.",
+   "hyp": "It can be played by 2 to 8 layers.",
+   "wer": 0.111
+  },
+  {
+   "file": "00391.npy",
+   "speaker": "0a0d9e1eed15",
+   "ref": "Belluschi's churches and residences differed from his commercial works.",
+   "hyp": "Belushi's churches and residences differ from his commercial works.",
+   "wer": 0.2
+  },
+  {
+   "file": "00392.npy",
+   "speaker": "0a0d9e1eed15",
+   "ref": "Additionally, he often used the call and response, Hip hip?",
+   "hyp": "Additionally, he often uses the call and response key please.",
+   "wer": 0.3
+  },
+  {
+   "file": "00393.npy",
+   "speaker": "0a0d9e1eed15",
+   "ref": "I think it's dreadful.",
+   "hyp": "I think it's dreadful.",
+   "wer": 0.0
+  },
+  {
+   "file": "00394.npy",
+   "speaker": "0a0d9e1eed15",
+   "ref": "However, units matching either description are used both on stage and in the studio.",
+   "hyp": "However, units meting either descriptions are used both on stage and in the studio.",
+   "wer": 0.143
+  },
+  {
+   "file": "00395.npy",
+   "speaker": "0a0d9e1eed15",
+   "ref": "Anti-France was originally a pejorative term used by the nationalist intellectual Charles Maurras.",
+   "hyp": "Huntington was originally a pejorative term used by the Nationalist intellectual Charles Moran.",
+   "wer": 0.214
+  },
+  {
+   "file": "00396.npy",
+   "speaker": "0a0d9e1eed15",
+   "ref": "Contrary to popular belief, the Great Wall of China is not visible from space.",
+   "hyp": "Contrary to popular belief, the Great Wall of China is not visible from space.",
+   "wer": 0.0
+  },
+  {
+   "file": "00397.npy",
+   "speaker": "0a0d9e1eed15",
+   "ref": "To the south it is South Street, leading to Moscow.",
+   "hyp": "To the south, it is south-through, leading to Moscow.",
+   "wer": 0.1
+  },
+  {
+   "file": "00398.npy",
+   "speaker": "2ab068b3e021",
+   "ref": "Bogner's girlfriend Barbi Henneberger and American Buddy Werner were recovered but had not survived.",
+   "hyp": "Bogner's girlfriend Barbie and burger and American buddy Werner were recovered but had not survived.",
+   "wer": 0.2
+  },
+  {
+   "file": "00399.npy",
+   "speaker": "5d76070ef3fc",
+   "ref": "Compared to the \"allowed\" fluorescence, the \"forbidden\" phosphorescence occurs on a much longer time scale.",
+   "hyp": "Compared to the allowed fluorescence, the forbidden profilicence occurs on a much longer time scale.",
+   "wer": 0.067
+  }
+ ]
+}
